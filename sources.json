@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "name": "RFI Afrique",
+      "url": "https://www.rfi.fr/fr/afrique/rss",
+      "language": "FR",
+      "enabled": true
+    },
+    {
+      "name": "BBC News Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "language": "EN",
+      "enabled": true
+    },
+    {
+      "name": "Africanews",
+      "url": "https://www.africanews.com/feed/rss",
+      "language": "EN",
+      "enabled": true
+    },
+    {
+      "name": "OMS Afrique – communiqués",
+      "url": "https://www.afro.who.int/rss-feeds",
+      "language": "EN",
+      "enabled": false
+    }
+  ]
+}
