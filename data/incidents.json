@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T15:36:53.310628+00:00",
+  "updated_at": "2026-12-27T16:13:36.902598+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
       "source": "RFI Afrique",
-      "status": "ERREUR",
-      "detail": "HTTP Error 403: Forbidden"
+      "status": "OK",
+      "items": 23
     },
     {
       "source": "BBC News Africa",
@@ -689,7 +689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300402+00:00"
+      "collected_at": "2026-12-27T16:13:36.858294+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -705,7 +705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300477+00:00"
+      "collected_at": "2026-12-27T16:13:36.858372+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -721,7 +721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300485+00:00"
+      "collected_at": "2026-12-27T16:13:36.858379+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -737,7 +737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300449+00:00"
+      "collected_at": "2026-12-27T16:13:36.858343+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -753,7 +753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300565+00:00"
+      "collected_at": "2026-12-27T16:13:36.858461+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -1265,7 +1265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300524+00:00"
+      "collected_at": "2026-12-27T16:13:36.858420+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -1377,7 +1377,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300410+00:00"
+      "collected_at": "2026-12-27T16:13:36.858302+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -1393,7 +1393,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300580+00:00"
+      "collected_at": "2026-12-27T16:13:36.858475+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -1537,7 +1537,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310472+00:00"
+      "collected_at": "2026-12-27T16:13:36.902422+00:00"
     },
     {
       "id": "51d28f14b8b88a5f07bb",
@@ -1553,7 +1553,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310481+00:00"
+      "collected_at": "2026-12-27T16:13:36.902430+00:00"
     },
     {
       "id": "cf2c0d9955cb6c90d51d",
@@ -1569,7 +1569,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310488+00:00"
+      "collected_at": "2026-12-27T16:13:36.902437+00:00"
     },
     {
       "id": "fa2bb8ca945ddcac6462",
@@ -1585,7 +1585,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310496+00:00"
+      "collected_at": "2026-12-27T16:13:36.902445+00:00"
     },
     {
       "id": "b67767150809bf3e0089",
@@ -1617,7 +1617,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310504+00:00"
+      "collected_at": "2026-12-27T16:13:36.902454+00:00"
     },
     {
       "id": "654ceb9761dba3a7752f",
@@ -1633,7 +1633,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310512+00:00"
+      "collected_at": "2026-12-27T16:13:36.902461+00:00"
     },
     {
       "id": "8d3d3c213abc62a3a7cc",
@@ -1649,7 +1649,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310520+00:00"
+      "collected_at": "2026-12-27T16:13:36.902469+00:00"
     },
     {
       "id": "379b1073289aa0258f2e",
@@ -1681,7 +1681,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310528+00:00"
+      "collected_at": "2026-12-27T16:13:36.902477+00:00"
     },
     {
       "id": "e95ff360a05de0892070",
@@ -2049,7 +2049,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300460+00:00"
+      "collected_at": "2026-12-27T16:13:36.858354+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -2257,7 +2257,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300441+00:00"
+      "collected_at": "2026-12-27T16:13:36.858336+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -2289,7 +2289,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300517+00:00"
+      "collected_at": "2026-12-27T16:13:36.858411+00:00"
     },
     {
       "id": "99be5e8623603327237a",
@@ -2305,7 +2305,39 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300548+00:00"
+      "collected_at": "2026-12-27T16:13:36.858444+00:00"
+    },
+    {
+      "id": "1dc7501d9f2fa66e4bf2",
+      "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+      "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations avaient éclaté dans le quartier Butsili après la mort d'un jeune, la veille, au centre de traitement d'Ebola. La société civile s'inquiète de la méfiance envers les soignants et de ses conséquences pour les malades.",
+      "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+      "published": "Sun, 27 Dec 2026 16:07:59 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-27T16:13:36.691917+00:00"
+    },
+    {
+      "id": "879d9701ad03a9e6baac",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-27T16:13:36.858209+00:00"
     },
     {
       "id": "23177cfe1f6da145416a",
@@ -2321,7 +2353,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310215+00:00"
+      "collected_at": "2026-12-27T16:13:36.902124+00:00"
     },
     {
       "id": "b29f1a20b605a25b87ee",
@@ -2337,7 +2369,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310236+00:00"
+      "collected_at": "2026-12-27T16:13:36.902153+00:00"
     },
     {
       "id": "bacd0c2bb4660c6d5804",
@@ -2353,7 +2385,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516868+00:00"
+      "collected_at": "2026-12-27T16:13:36.692007+00:00"
     },
     {
       "id": "2848f9f9f4b9e058bddb",
@@ -2369,7 +2401,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310245+00:00"
+      "collected_at": "2026-12-27T16:13:36.902162+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -2385,7 +2417,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310254+00:00"
+      "collected_at": "2026-12-27T16:13:36.902171+00:00"
     },
     {
       "id": "1e4be9d43a78675166de",
@@ -2401,23 +2433,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310263+00:00"
-    },
-    {
-      "id": "879d9701ad03a9e6baac",
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 07:26:19 GMT",
-      "source": "BBC News Africa",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300320+00:00"
+      "collected_at": "2026-12-27T16:13:36.902211+00:00"
     },
     {
       "id": "d3608cb2fffd45063952",
@@ -2433,7 +2449,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517171+00:00"
+      "collected_at": "2026-12-27T16:13:36.692110+00:00"
     },
     {
       "id": "45d6595fc7c21bf301dd",
@@ -2449,7 +2465,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516824+00:00"
+      "collected_at": "2026-12-27T16:13:36.691990+00:00"
     },
     {
       "id": "b898bcfd59ef8f77e661",
@@ -2465,7 +2481,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517055+00:00"
+      "collected_at": "2026-12-27T16:13:36.692077+00:00"
     },
     {
       "id": "8a5ef3b2df374ab0c046",
@@ -2481,7 +2497,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516961+00:00"
+      "collected_at": "2026-12-27T16:13:36.692041+00:00"
     },
     {
       "id": "18bdc589592c760883ef",
@@ -2497,7 +2513,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517094+00:00"
+      "collected_at": "2026-12-27T16:13:36.692090+00:00"
     },
     {
       "id": "313ac02414377204b1cd",
@@ -2513,12 +2529,12 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516913+00:00"
+      "collected_at": "2026-12-27T16:13:36.692024+00:00"
     },
     {
       "id": "f8c017e9557b3b933638",
       "title": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
-      "summary": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins 20 morts et plusieurs blessés, selon une source du ministère de la Défense. Aucun bilan officiel n'a pour l'heure été communiqué.",
+      "summary": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins 21 morts et 31 blessés, selon les services du Premier ministre Joseph Dion Ngute.",
       "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
       "published": "Sun, 27 Dec 2026 03:08:03 GMT",
       "source": "RFI Afrique",
@@ -2529,7 +2545,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516708+00:00"
+      "collected_at": "2026-12-27T16:13:36.691954+00:00"
     },
     {
       "id": "717c774fe6cd0f4379dc",
@@ -2545,7 +2561,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300350+00:00"
+      "collected_at": "2026-12-27T16:13:36.858241+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -2577,7 +2593,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300468+00:00"
+      "collected_at": "2026-12-27T16:13:36.858362+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -2625,7 +2641,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300418+00:00"
+      "collected_at": "2026-12-27T16:13:36.858311+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -2657,7 +2673,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300541+00:00"
+      "collected_at": "2026-12-27T16:13:36.858436+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -2673,7 +2689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300573+00:00"
+      "collected_at": "2026-12-27T16:13:36.858468+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -2689,7 +2705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.516776+00:00"
+      "collected_at": "2026-12-27T16:13:36.691972+00:00"
     },
     {
       "id": "627333f28b701ffcb067",
@@ -2705,7 +2721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517216+00:00"
+      "collected_at": "2026-12-27T16:13:36.692124+00:00"
     },
     {
       "id": "fbae1daff28be73832e4",
@@ -2721,7 +2737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300369+00:00"
+      "collected_at": "2026-12-27T16:13:36.858259+00:00"
     },
     {
       "id": "0845f5f5d9038ed43601",
@@ -2737,7 +2753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517304+00:00"
+      "collected_at": "2026-12-27T16:13:36.692154+00:00"
     },
     {
       "id": "7b2cd682608d64169817",
@@ -2753,7 +2769,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517417+00:00"
+      "collected_at": "2026-12-27T16:13:36.692216+00:00"
     },
     {
       "id": "b9720abd7375f755eb0d",
@@ -2769,7 +2785,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517013+00:00"
+      "collected_at": "2026-12-27T16:13:36.692061+00:00"
     },
     {
       "id": "7797bb6ab7cd070d76cd",
@@ -2785,7 +2801,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517264+00:00"
+      "collected_at": "2026-12-27T16:13:36.692141+00:00"
     },
     {
       "id": "a785fbeb0d2a4ab76880",
@@ -2801,7 +2817,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517385+00:00"
+      "collected_at": "2026-12-27T16:13:36.692202+00:00"
     },
     {
       "id": "821c6f2f4c732bcc37e5",
@@ -2817,7 +2833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310274+00:00"
+      "collected_at": "2026-12-27T16:13:36.902224+00:00"
     },
     {
       "id": "e314c99d1ab4e33b2aea",
@@ -2849,7 +2865,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300360+00:00"
+      "collected_at": "2026-12-27T16:13:36.858250+00:00"
     },
     {
       "id": "f4db91c9ef0097848131",
@@ -2865,7 +2881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310283+00:00"
+      "collected_at": "2026-12-27T16:13:36.902233+00:00"
     },
     {
       "id": "21b0af3a4a889114bcb4",
@@ -2881,7 +2897,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310292+00:00"
+      "collected_at": "2026-12-27T16:13:36.902241+00:00"
     },
     {
       "id": "b8fbac52b467120bc87e",
@@ -2897,7 +2913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517348+00:00"
+      "collected_at": "2026-12-27T16:13:36.692170+00:00"
     },
     {
       "id": "8cd064f5a467450490c9",
@@ -2913,7 +2929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310301+00:00"
+      "collected_at": "2026-12-27T16:13:36.902249+00:00"
     },
     {
       "id": "d98ce6b70e0936f26607",
@@ -2929,7 +2945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310308+00:00"
+      "collected_at": "2026-12-27T16:13:36.902258+00:00"
     },
     {
       "id": "2685ada7ef82803b00dc",
@@ -2977,7 +2993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310318+00:00"
+      "collected_at": "2026-12-27T16:13:36.902266+00:00"
     },
     {
       "id": "3e49d4f1e988234cd75b",
@@ -3009,7 +3025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517536+00:00"
+      "collected_at": "2026-12-27T16:13:36.692264+00:00"
     },
     {
       "id": "e31e3a562af5f8efbb7a",
@@ -3057,7 +3073,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517497+00:00"
+      "collected_at": "2026-12-27T16:13:36.692248+00:00"
     },
     {
       "id": "a744811832c2529ef9b5",
@@ -3073,7 +3089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517604+00:00"
+      "collected_at": "2026-12-27T16:13:36.692291+00:00"
     },
     {
       "id": "3dbfc0239df69116ac13",
@@ -3105,7 +3121,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300376+00:00"
+      "collected_at": "2026-12-27T16:13:36.858268+00:00"
     },
     {
       "id": "3fe34208a201ac02bc82",
@@ -3121,7 +3137,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300426+00:00"
+      "collected_at": "2026-12-27T16:13:36.858319+00:00"
     },
     {
       "id": "fd8cd5228cf86396e02b",
@@ -3137,7 +3153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300556+00:00"
+      "collected_at": "2026-12-27T16:13:36.858451+00:00"
     },
     {
       "id": "3378ff758dd0f9bf7c67",
@@ -3473,7 +3489,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300532+00:00"
+      "collected_at": "2026-12-27T16:13:36.858428+00:00"
     },
     {
       "id": "dda7d94a51a80a7c71cc",
@@ -3633,7 +3649,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300493+00:00"
+      "collected_at": "2026-12-27T16:13:36.858387+00:00"
     },
     {
       "id": "361e1b757858f80e3fd3",
@@ -3697,7 +3713,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517632+00:00"
+      "collected_at": "2026-12-27T16:13:36.692302+00:00"
     },
     {
       "id": "d532e7fd9abe13193859",
@@ -3713,7 +3729,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517568+00:00"
+      "collected_at": "2026-12-27T16:13:36.692277+00:00"
     },
     {
       "id": "cb72b8a9ff6c08c47928",
@@ -3729,7 +3745,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310326+00:00"
+      "collected_at": "2026-12-27T16:13:36.902274+00:00"
     },
     {
       "id": "098210409823a3262e24",
@@ -3745,7 +3761,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310336+00:00"
+      "collected_at": "2026-12-27T16:13:36.902283+00:00"
     },
     {
       "id": "811c371daedb18766eb6",
@@ -3761,7 +3777,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.300384+00:00"
+      "collected_at": "2026-12-27T16:13:36.858276+00:00"
     },
     {
       "id": "8db919624b7e93be8749",
@@ -3777,7 +3793,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310345+00:00"
+      "collected_at": "2026-12-27T16:13:36.902291+00:00"
     },
     {
       "id": "77c419b82a7ccb2c3239",
@@ -3793,7 +3809,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517453+00:00"
+      "collected_at": "2026-12-27T16:13:36.692231+00:00"
     },
     {
       "id": "c23af1993fe4224ccae5",
@@ -3809,7 +3825,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310356+00:00"
+      "collected_at": "2026-12-27T16:13:36.902302+00:00"
     },
     {
       "id": "ac9b9a650156748a7558",
@@ -3841,7 +3857,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310365+00:00"
+      "collected_at": "2026-12-27T16:13:36.902310+00:00"
     },
     {
       "id": "560365396215d4aa6e1e",
@@ -3857,7 +3873,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310373+00:00"
+      "collected_at": "2026-12-27T16:13:36.902319+00:00"
     },
     {
       "id": "fb71e1753bce558112a0",
@@ -3873,7 +3889,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310384+00:00"
+      "collected_at": "2026-12-27T16:13:36.902330+00:00"
     },
     {
       "id": "20d2d706437c81e3f244",
@@ -3889,7 +3905,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310392+00:00"
+      "collected_at": "2026-12-27T16:13:36.902337+00:00"
     },
     {
       "id": "34dc75a3021d7d61bd3f",
@@ -3921,7 +3937,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310400+00:00"
+      "collected_at": "2026-12-27T16:13:36.902345+00:00"
     },
     {
       "id": "620ac79e1100bcd0ecd4",
@@ -3953,7 +3969,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310413+00:00"
+      "collected_at": "2026-12-27T16:13:36.902353+00:00"
     },
     {
       "id": "704c7489a6eba2685e96",
@@ -3969,7 +3985,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310422+00:00"
+      "collected_at": "2026-12-27T16:13:36.902362+00:00"
     },
     {
       "id": "0b30eed69ce1ae7b6a06",
@@ -3985,7 +4001,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T15:36:53.310430+00:00"
+      "collected_at": "2026-12-27T16:13:36.902370+00:00"
     },
     {
       "id": "30d1873aceda208d043a",
@@ -4002,22 +4018,6 @@
       "rdg": "",
       "category": "Non classé",
       "collected_at": "2026-12-26T20:38:05.399616+00:00"
-    },
-    {
-      "id": "10894850dac9781868b2",
-      "title": "Gabon: un nouveau barrage hydroélectrique inauguré pour réduire les coupures d'électricité à Libreville",
-      "summary": "Au Gabon, le président Brice Clotaire Oligui Nguema a inauguré mercredi 23 décembre un nouveau barrage hydroélectrique qui permettra à Libreville de limiter les coupures d’électricité, y compris les délestages à l’origine des désagréments pour les ménages et le tissu industriel en plein boum autour de la capitale.",
-      "url": "https://www.rfi.fr/fr/afrique/20261225-gabon-un-nouveau-barrage-hydro%C3%A9lectrique-inaugur%C3%A9-pour-r%C3%A9duire-les-coupures-d-%C3%A9lectricit%C3%A9-%C3%A0-libreville",
-      "published": "Fri, 25 Dec 2026 10:56:56 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-26T18:44:15.666832+00:00"
     }
   ]
 }
