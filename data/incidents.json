@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T11:42:10.145425+00:00",
+  "updated_at": "2026-12-27T12:51:44.930680+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
       "source": "RFI Afrique",
       "status": "OK",
-      "items": 25
+      "items": 24
     },
     {
       "source": "BBC News Africa",
@@ -689,7 +689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076060+00:00"
+      "collected_at": "2026-12-27T12:51:44.775040+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -705,7 +705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076159+00:00"
+      "collected_at": "2026-12-27T12:51:44.775120+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -721,7 +721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076169+00:00"
+      "collected_at": "2026-12-27T12:51:44.775128+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -737,7 +737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076123+00:00"
+      "collected_at": "2026-12-27T12:51:44.775090+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -753,7 +753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076286+00:00"
+      "collected_at": "2026-12-27T12:51:44.775214+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -1265,7 +1265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076227+00:00"
+      "collected_at": "2026-12-27T12:51:44.775168+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -1377,7 +1377,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076071+00:00"
+      "collected_at": "2026-12-27T12:51:44.775049+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -1393,7 +1393,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076307+00:00"
+      "collected_at": "2026-12-27T12:51:44.775230+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -1537,7 +1537,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145214+00:00"
+      "collected_at": "2026-12-27T12:51:44.930489+00:00"
     },
     {
       "id": "51d28f14b8b88a5f07bb",
@@ -1553,7 +1553,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145225+00:00"
+      "collected_at": "2026-12-27T12:51:44.930497+00:00"
     },
     {
       "id": "cf2c0d9955cb6c90d51d",
@@ -1569,7 +1569,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145235+00:00"
+      "collected_at": "2026-12-27T12:51:44.930504+00:00"
     },
     {
       "id": "fa2bb8ca945ddcac6462",
@@ -1585,7 +1585,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145246+00:00"
+      "collected_at": "2026-12-27T12:51:44.930513+00:00"
     },
     {
       "id": "b67767150809bf3e0089",
@@ -1617,7 +1617,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145258+00:00"
+      "collected_at": "2026-12-27T12:51:44.930521+00:00"
     },
     {
       "id": "654ceb9761dba3a7752f",
@@ -1633,7 +1633,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145268+00:00"
+      "collected_at": "2026-12-27T12:51:44.930530+00:00"
     },
     {
       "id": "8d3d3c213abc62a3a7cc",
@@ -1649,7 +1649,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145278+00:00"
+      "collected_at": "2026-12-27T12:51:44.930538+00:00"
     },
     {
       "id": "379b1073289aa0258f2e",
@@ -1681,7 +1681,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145289+00:00"
+      "collected_at": "2026-12-27T12:51:44.930546+00:00"
     },
     {
       "id": "e95ff360a05de0892070",
@@ -1697,7 +1697,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145302+00:00"
+      "collected_at": "2026-12-27T12:51:44.930556+00:00"
     },
     {
       "id": "908532d8d1c3da1c97f1",
@@ -2049,7 +2049,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076136+00:00"
+      "collected_at": "2026-12-27T12:51:44.775102+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -2257,7 +2257,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076112+00:00"
+      "collected_at": "2026-12-27T12:51:44.775082+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -2289,7 +2289,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076215+00:00"
+      "collected_at": "2026-12-27T12:51:44.775160+00:00"
     },
     {
       "id": "99be5e8623603327237a",
@@ -2305,7 +2305,39 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076260+00:00"
+      "collected_at": "2026-12-27T12:51:44.775194+00:00"
+    },
+    {
+      "id": "b29f1a20b605a25b87ee",
+      "title": "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
+      "summary": "To celebrate Christmas, the Bishop of Goma organised a meal for homeless children, orphans, widows, and the elderly. This act of solidarity was intended to bring a little comfort to the most vulnerable, as the war in eastern DRC continues to upend thousands of lives.",
+      "url": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
+      "published": "Sun, 27 Dec 2026 12:05:45 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-27T12:51:44.930221+00:00"
+    },
+    {
+      "id": "bacd0c2bb4660c6d5804",
+      "title": "Mauritanie: tensions à Nouakchott autour du sit-in d'un orpailleur, l'opposition dénonce l'agression d'une députée",
+      "summary": "Mardi 22 décembre, la députée de l'opposition Aminata El Hacen Dia, du parti Sawab, s'est rendue place de la Liberté, face à la présidence, pour soutenir Arafat Ould Safra. Ce représentant des orpailleurs venait d'entamer un sit-in, après une longue marche depuis Zouérate, pour protester contre la décision d'évacuer les sites d'orpaillage situés à moins de 10 kilomètres de la frontière algérienne. Selon les députés de l'opposition, la parlementaire a été bousculée par des policiers. Ils dénoncent « une atteinte grave aux libertés publiques et à l'institution parlementaire ».",
+      "url": "https://www.rfi.fr/fr/afrique/20261227-mauritanie-tensions-%C3%A0-nouakchott-autour-du-sit-in-d-un-orpailleur-l-opposition-d%C3%A9nonce-l-agression-d-une-d%C3%A9put%C3%A9e",
+      "published": "Sun, 27 Dec 2026 11:44:59 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-27T12:51:44.581677+00:00"
     },
     {
       "id": "2848f9f9f4b9e058bddb",
@@ -2321,7 +2353,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144885+00:00"
+      "collected_at": "2026-12-27T12:51:44.930245+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -2337,7 +2369,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144912+00:00"
+      "collected_at": "2026-12-27T12:51:44.930255+00:00"
     },
     {
       "id": "1e4be9d43a78675166de",
@@ -2353,7 +2385,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144926+00:00"
+      "collected_at": "2026-12-27T12:51:44.930265+00:00"
     },
     {
       "id": "879d9701ad03a9e6baac",
@@ -2369,7 +2401,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.075968+00:00"
+      "collected_at": "2026-12-27T12:51:44.774965+00:00"
     },
     {
       "id": "d3608cb2fffd45063952",
@@ -2385,7 +2417,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694453+00:00"
+      "collected_at": "2026-12-27T12:51:44.581791+00:00"
     },
     {
       "id": "45d6595fc7c21bf301dd",
@@ -2401,7 +2433,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694307+00:00"
+      "collected_at": "2026-12-27T12:51:44.581656+00:00"
     },
     {
       "id": "b898bcfd59ef8f77e661",
@@ -2417,7 +2449,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694407+00:00"
+      "collected_at": "2026-12-27T12:51:44.581753+00:00"
     },
     {
       "id": "8a5ef3b2df374ab0c046",
@@ -2433,7 +2465,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694356+00:00"
+      "collected_at": "2026-12-27T12:51:44.581715+00:00"
     },
     {
       "id": "18bdc589592c760883ef",
@@ -2449,7 +2481,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694426+00:00"
+      "collected_at": "2026-12-27T12:51:44.581768+00:00"
     },
     {
       "id": "313ac02414377204b1cd",
@@ -2465,7 +2497,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694331+00:00"
+      "collected_at": "2026-12-27T12:51:44.581696+00:00"
     },
     {
       "id": "f8c017e9557b3b933638",
@@ -2481,7 +2513,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694233+00:00"
+      "collected_at": "2026-12-27T12:51:44.581572+00:00"
     },
     {
       "id": "717c774fe6cd0f4379dc",
@@ -2497,7 +2529,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.075995+00:00"
+      "collected_at": "2026-12-27T12:51:44.774988+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -2529,7 +2561,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076147+00:00"
+      "collected_at": "2026-12-27T12:51:44.775110+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -2577,7 +2609,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076082+00:00"
+      "collected_at": "2026-12-27T12:51:44.775057+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -2609,7 +2641,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076249+00:00"
+      "collected_at": "2026-12-27T12:51:44.775185+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -2625,7 +2657,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076296+00:00"
+      "collected_at": "2026-12-27T12:51:44.775222+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -2641,7 +2673,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694281+00:00"
+      "collected_at": "2026-12-27T12:51:44.581609+00:00"
     },
     {
       "id": "627333f28b701ffcb067",
@@ -2657,7 +2689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694472+00:00"
+      "collected_at": "2026-12-27T12:51:44.581806+00:00"
     },
     {
       "id": "fbae1daff28be73832e4",
@@ -2673,7 +2705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076017+00:00"
+      "collected_at": "2026-12-27T12:51:44.775006+00:00"
     },
     {
       "id": "0845f5f5d9038ed43601",
@@ -2689,7 +2721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694513+00:00"
+      "collected_at": "2026-12-27T12:51:44.581838+00:00"
     },
     {
       "id": "7b2cd682608d64169817",
@@ -2705,7 +2737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694572+00:00"
+      "collected_at": "2026-12-27T12:51:44.581885+00:00"
     },
     {
       "id": "b9720abd7375f755eb0d",
@@ -2721,7 +2753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694385+00:00"
+      "collected_at": "2026-12-27T12:51:44.581737+00:00"
     },
     {
       "id": "7797bb6ab7cd070d76cd",
@@ -2737,7 +2769,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694495+00:00"
+      "collected_at": "2026-12-27T12:51:44.581824+00:00"
     },
     {
       "id": "a785fbeb0d2a4ab76880",
@@ -2753,7 +2785,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694553+00:00"
+      "collected_at": "2026-12-27T12:51:44.581871+00:00"
     },
     {
       "id": "821c6f2f4c732bcc37e5",
@@ -2769,7 +2801,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144942+00:00"
+      "collected_at": "2026-12-27T12:51:44.930278+00:00"
     },
     {
       "id": "e314c99d1ab4e33b2aea",
@@ -2801,7 +2833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076007+00:00"
+      "collected_at": "2026-12-27T12:51:44.774998+00:00"
     },
     {
       "id": "f4db91c9ef0097848131",
@@ -2817,7 +2849,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144955+00:00"
+      "collected_at": "2026-12-27T12:51:44.930289+00:00"
     },
     {
       "id": "21b0af3a4a889114bcb4",
@@ -2833,7 +2865,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144968+00:00"
+      "collected_at": "2026-12-27T12:51:44.930298+00:00"
     },
     {
       "id": "b8fbac52b467120bc87e",
@@ -2849,7 +2881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694535+00:00"
+      "collected_at": "2026-12-27T12:51:44.581856+00:00"
     },
     {
       "id": "8cd064f5a467450490c9",
@@ -2865,7 +2897,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144980+00:00"
+      "collected_at": "2026-12-27T12:51:44.930306+00:00"
     },
     {
       "id": "d98ce6b70e0936f26607",
@@ -2881,7 +2913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.144990+00:00"
+      "collected_at": "2026-12-27T12:51:44.930315+00:00"
     },
     {
       "id": "2685ada7ef82803b00dc",
@@ -2897,7 +2929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694703+00:00"
+      "collected_at": "2026-12-27T12:51:44.581989+00:00"
     },
     {
       "id": "1ef969e6e8d7b5e857b8",
@@ -2929,7 +2961,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145001+00:00"
+      "collected_at": "2026-12-27T12:51:44.930324+00:00"
     },
     {
       "id": "3e49d4f1e988234cd75b",
@@ -2961,7 +2993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694638+00:00"
+      "collected_at": "2026-12-27T12:51:44.581937+00:00"
     },
     {
       "id": "e31e3a562af5f8efbb7a",
@@ -2977,7 +3009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694723+00:00"
+      "collected_at": "2026-12-27T12:51:44.582006+00:00"
     },
     {
       "id": "9ff0a59ccbb76deb2a41",
@@ -3009,7 +3041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694615+00:00"
+      "collected_at": "2026-12-27T12:51:44.581920+00:00"
     },
     {
       "id": "a744811832c2529ef9b5",
@@ -3025,7 +3057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694675+00:00"
+      "collected_at": "2026-12-27T12:51:44.581966+00:00"
     },
     {
       "id": "3dbfc0239df69116ac13",
@@ -3057,7 +3089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076028+00:00"
+      "collected_at": "2026-12-27T12:51:44.775014+00:00"
     },
     {
       "id": "3fe34208a201ac02bc82",
@@ -3073,7 +3105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076092+00:00"
+      "collected_at": "2026-12-27T12:51:44.775066+00:00"
     },
     {
       "id": "fd8cd5228cf86396e02b",
@@ -3089,7 +3121,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076271+00:00"
+      "collected_at": "2026-12-27T12:51:44.775203+00:00"
     },
     {
       "id": "3378ff758dd0f9bf7c67",
@@ -3425,7 +3457,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076237+00:00"
+      "collected_at": "2026-12-27T12:51:44.775176+00:00"
     },
     {
       "id": "dda7d94a51a80a7c71cc",
@@ -3585,7 +3617,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076180+00:00"
+      "collected_at": "2026-12-27T12:51:44.775136+00:00"
     },
     {
       "id": "361e1b757858f80e3fd3",
@@ -3649,7 +3681,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694690+00:00"
+      "collected_at": "2026-12-27T12:51:44.581978+00:00"
     },
     {
       "id": "d532e7fd9abe13193859",
@@ -3665,7 +3697,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694655+00:00"
+      "collected_at": "2026-12-27T12:51:44.581950+00:00"
     },
     {
       "id": "cb72b8a9ff6c08c47928",
@@ -3681,7 +3713,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145012+00:00"
+      "collected_at": "2026-12-27T12:51:44.930333+00:00"
     },
     {
       "id": "098210409823a3262e24",
@@ -3697,7 +3729,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145026+00:00"
+      "collected_at": "2026-12-27T12:51:44.930343+00:00"
     },
     {
       "id": "811c371daedb18766eb6",
@@ -3713,7 +3745,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.076039+00:00"
+      "collected_at": "2026-12-27T12:51:44.775023+00:00"
     },
     {
       "id": "8db919624b7e93be8749",
@@ -3729,7 +3761,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145037+00:00"
+      "collected_at": "2026-12-27T12:51:44.930352+00:00"
     },
     {
       "id": "77c419b82a7ccb2c3239",
@@ -3745,7 +3777,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:09.694592+00:00"
+      "collected_at": "2026-12-27T12:51:44.581901+00:00"
     },
     {
       "id": "c23af1993fe4224ccae5",
@@ -3761,7 +3793,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145052+00:00"
+      "collected_at": "2026-12-27T12:51:44.930364+00:00"
     },
     {
       "id": "ac9b9a650156748a7558",
@@ -3793,7 +3825,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145063+00:00"
+      "collected_at": "2026-12-27T12:51:44.930373+00:00"
     },
     {
       "id": "560365396215d4aa6e1e",
@@ -3809,7 +3841,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145074+00:00"
+      "collected_at": "2026-12-27T12:51:44.930382+00:00"
     },
     {
       "id": "fb71e1753bce558112a0",
@@ -3825,7 +3857,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145089+00:00"
+      "collected_at": "2026-12-27T12:51:44.930393+00:00"
     },
     {
       "id": "20d2d706437c81e3f244",
@@ -3841,7 +3873,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145104+00:00"
+      "collected_at": "2026-12-27T12:51:44.930401+00:00"
     },
     {
       "id": "34dc75a3021d7d61bd3f",
@@ -3873,7 +3905,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145116+00:00"
+      "collected_at": "2026-12-27T12:51:44.930410+00:00"
     },
     {
       "id": "620ac79e1100bcd0ecd4",
@@ -3905,7 +3937,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145127+00:00"
+      "collected_at": "2026-12-27T12:51:44.930419+00:00"
     },
     {
       "id": "704c7489a6eba2685e96",
@@ -3921,7 +3953,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145138+00:00"
+      "collected_at": "2026-12-27T12:51:44.930429+00:00"
     },
     {
       "id": "0b30eed69ce1ae7b6a06",
@@ -3937,7 +3969,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145149+00:00"
+      "collected_at": "2026-12-27T12:51:44.930437+00:00"
     },
     {
       "id": "30d1873aceda208d043a",
@@ -3986,38 +4018,6 @@
       "rdg": "",
       "category": "Non classé",
       "collected_at": "2026-12-26T18:02:29.542535+00:00"
-    },
-    {
-      "id": "1907738ae6922c9d8fa8",
-      "title": "L'Italie craint une augmentation de la pression migratoire depuis la Libye",
-      "summary": "Ces dernières semaines, le nombre de migrants ayant atteint les côtes italiennes a littéralement explosé. L’Italie redoute que les autorités de l'Ouest libyen ne retiennent plus les migrants qui passent par le pays. Cela fait suite au rapprochement récent de Rome avec Saddam Haftar, le fils du maréchal Khalifa Haftar, devenu cette semaine commandant de l'Armée nationale libyenne (ANL).",
-      "url": "https://www.rfi.fr/fr/afrique/20261225-l-italie-craint-une-augmentation-de-la-pression-migratoire-depuis-la-libye",
-      "published": "Fri, 25 Dec 2026 10:43:40 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-26T22:11:26.204934+00:00"
-    },
-    {
-      "id": "2951d04254b98b7b5b37",
-      "title": "DRC: Fear of renewed fighting overshadows Christmas in Uvira",
-      "summary": "In Uvira, Christmas is unfolding under the shadow of insecurity and economic hardship. For families and small traders alike, celebration has taken a back seat to more urgent concerns: finding food, making ends meet and, above all, hoping for peace to return.",
-      "url": "http://www.africanews.com/2026/12/25/drc-fear-of-renewed-fighting-overshadows-christmas-in-uvira/",
-      "published": "Fri, 25 Dec 2026 09:50:43 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-27T11:42:10.145172+00:00"
     }
   ]
 }
