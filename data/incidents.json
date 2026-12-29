@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:53:54.203792+00:00",
+  "updated_at": "2026-12-29T11:48:13.872575+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
@@ -689,7 +689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149315+00:00"
+      "collected_at": "2026-12-29T11:48:13.861771+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -705,7 +705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149394+00:00"
+      "collected_at": "2026-12-29T11:48:13.861873+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -721,7 +721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149402+00:00"
+      "collected_at": "2026-12-29T11:48:13.861880+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -737,7 +737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149366+00:00"
+      "collected_at": "2026-12-29T11:48:13.861817+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -753,7 +753,71 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149489+00:00"
+      "collected_at": "2026-12-29T11:48:13.861927+00:00"
+    },
+    {
+      "id": "693139d4cd60723dd361",
+      "title": "Kenya: un artiste peint durant 254 heures d’affilée pour briser un record du «Guinness Book»",
+      "summary": "C’est un marathon non pas de course à pied mais artistique que vient d’achever un artiste kényan. Âgé de 30 ans, Alfred Mwatika a peint pendant plus de 250 heures d’affilée. Ce dernier a largement dépassé le record homologué par le Guinness Book, établi en 2025 par un Nigérian (un peu plus de 200 heures). Dans la nuit du 28 au 29 décembre, il a atteint son objectif : 254 heures, un nombre correspondant à l’indicatif téléphonique de son pays.",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-kenya-un-artiste-peint-durant-254-heures-d-affil%C3%A9e-pour-briser-un-record-du-guinness-book",
+      "published": "Tue, 29 Dec 2026 11:35:42 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.835231+00:00"
+    },
+    {
+      "id": "e52002590189cbccb7a3",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 11:22:35 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.861706+00:00"
+    },
+    {
+      "id": "dc82c7d9c30a86dea61f",
+      "title": "South Sudan: President Salva Kiir launches election campaign ahead of historic vote",
+      "summary": "The country's electoral commission has provisionally approved nine presidential candidates, including Kiir, while rejecting nine others. The final list is expected on January 18.",
+      "url": "http://www.africanews.com/2026/12/29/south-sudan-president-salva-kiir-launches-election-campaign-ahead-of-historic-vote/",
+      "published": "Tue, 29 Dec 2026 11:09:02 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.872203+00:00"
+    },
+    {
+      "id": "fde5e64696be2f13cd74",
+      "title": "CAF chief Motsepe to head inspection of 2027 AFCON hosts",
+      "summary": "The president of the Confederation of African Football Patrice Motsepe says he’ll visit Kenya, Tanzania and Uganda next month to check their readiness for the 2027 Africa Cup of Nations.",
+      "url": "http://www.africanews.com/2026/12/29/caf-chief-motsepe-to-head-inspection-of-2027-afcon-hosts/",
+      "published": "Tue, 29 Dec 2026 10:49:41 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.872222+00:00"
     },
     {
       "id": "e14d71363025f4d196bd",
@@ -769,7 +833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942830+00:00"
+      "collected_at": "2026-12-29T11:48:13.835150+00:00"
     },
     {
       "id": "bcf30c1848a428b361ff",
@@ -785,7 +849,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203371+00:00"
+      "collected_at": "2026-12-29T11:48:13.872232+00:00"
     },
     {
       "id": "98b6091b1917cbe6c5c0",
@@ -801,7 +865,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203392+00:00"
+      "collected_at": "2026-12-29T11:48:13.872241+00:00"
     },
     {
       "id": "7c1e0c7729a480305861",
@@ -817,7 +881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203405+00:00"
+      "collected_at": "2026-12-29T11:48:13.872251+00:00"
     },
     {
       "id": "1d2e70614ad7c74c9721",
@@ -833,7 +897,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203667+00:00"
+      "collected_at": "2026-12-29T11:48:13.872499+00:00"
     },
     {
       "id": "3349a198451484a65caf",
@@ -849,7 +913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203415+00:00"
+      "collected_at": "2026-12-29T11:48:13.872259+00:00"
     },
     {
       "id": "3989c92e20a0e737a221",
@@ -865,7 +929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203649+00:00"
+      "collected_at": "2026-12-29T11:48:13.872482+00:00"
     },
     {
       "id": "fdb7cacf24cb1531cf4e",
@@ -881,7 +945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203562+00:00"
+      "collected_at": "2026-12-29T11:48:13.872399+00:00"
     },
     {
       "id": "8aa2c1d53107962c0b87",
@@ -897,7 +961,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203452+00:00"
+      "collected_at": "2026-12-29T11:48:13.872293+00:00"
     },
     {
       "id": "bd8a58e4a69c18e6c485",
@@ -913,7 +977,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203479+00:00"
+      "collected_at": "2026-12-29T11:48:13.872320+00:00"
     },
     {
       "id": "54701428a9c61015a9e9",
@@ -929,7 +993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203554+00:00"
+      "collected_at": "2026-12-29T11:48:13.872391+00:00"
     },
     {
       "id": "530135b3c15467432dd1",
@@ -945,7 +1009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203518+00:00"
+      "collected_at": "2026-12-29T11:48:13.872357+00:00"
     },
     {
       "id": "767b56dfdc4ac69bea72",
@@ -961,7 +1025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203425+00:00"
+      "collected_at": "2026-12-29T11:48:13.872269+00:00"
     },
     {
       "id": "6edead376a0ae44b597b",
@@ -977,7 +1041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149182+00:00"
+      "collected_at": "2026-12-29T11:48:13.861688+00:00"
     },
     {
       "id": "4982a5d174909a54102f",
@@ -993,7 +1057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203435+00:00"
+      "collected_at": "2026-12-29T11:48:13.872277+00:00"
     },
     {
       "id": "fe2a549af38919667e23",
@@ -1009,7 +1073,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942807+00:00"
+      "collected_at": "2026-12-29T11:48:13.835129+00:00"
     },
     {
       "id": "e3f2ecd694cb50b739ce",
@@ -1025,7 +1089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203444+00:00"
+      "collected_at": "2026-12-29T11:48:13.872285+00:00"
     },
     {
       "id": "5de877f69e5c1de44777",
@@ -1041,7 +1105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942970+00:00"
+      "collected_at": "2026-12-29T11:48:13.835301+00:00"
     },
     {
       "id": "03432ef8fbae3fa06044",
@@ -1057,7 +1121,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942789+00:00"
+      "collected_at": "2026-12-29T11:48:13.835112+00:00"
     },
     {
       "id": "a4737abd00f8ad5c3009",
@@ -1076,22 +1140,6 @@
       "collected_at": "2026-12-29T09:54:21.010598+00:00"
     },
     {
-      "id": "e52002590189cbccb7a3",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 05:11:42 GMT",
-      "source": "BBC News Africa",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149206+00:00"
-    },
-    {
       "id": "1489160c8143a8408e27",
       "title": "Soudan: Khartoum qualifie l'Éthiopie d'«État agresseur», des milliers de déplacés dans l'État de Gedaref",
       "summary": "Le secrétaire général des Nations unies, Antonio Guterres, a réclamé lundi 28 décembre la « cessation immédiate » des « attaques transfrontalières » au Soudan, alors que depuis plusieurs jours la tension reste vive entre le Soudan et l'Éthiopie. Khartoum, qui accuse son voisin de soutenir les Forces de soutien rapide (FSR), a rappelé dimanche son ambassadeur en Éthiopie « pour consultations ». Ces affrontements suscitent la crainte de l'ouverture d'un nouveau front dans la guerre qui déchire le Soudan depuis près de quatre ans.",
@@ -1105,7 +1153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942867+00:00"
+      "collected_at": "2026-12-29T11:48:13.835214+00:00"
     },
     {
       "id": "9933c89817671969f85f",
@@ -1121,7 +1169,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942753+00:00"
+      "collected_at": "2026-12-29T11:48:13.835079+00:00"
     },
     {
       "id": "418371a856ea4a43e3fb",
@@ -1137,7 +1185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942906+00:00"
+      "collected_at": "2026-12-29T11:48:13.835257+00:00"
     },
     {
       "id": "0aad9f4e26f16c8e5d48",
@@ -1153,7 +1201,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942951+00:00"
+      "collected_at": "2026-12-29T11:48:13.835286+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -1665,7 +1713,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149444+00:00"
+      "collected_at": "2026-12-29T11:48:13.861887+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -1777,7 +1825,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149324+00:00"
+      "collected_at": "2026-12-29T11:48:13.861778+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -1793,7 +1841,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149504+00:00"
+      "collected_at": "2026-12-29T11:48:13.861940+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -2449,7 +2497,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149376+00:00"
+      "collected_at": "2026-12-29T11:48:13.861858+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -2657,7 +2705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149357+00:00"
+      "collected_at": "2026-12-29T11:48:13.861809+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -2705,7 +2753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149470+00:00"
+      "collected_at": "2026-12-29T11:48:13.861910+00:00"
     },
     {
       "id": "4f058bca58f39c3b5308",
@@ -2833,7 +2881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149261+00:00"
+      "collected_at": "2026-12-29T11:48:13.861732+00:00"
     },
     {
       "id": "6f88be501c7f2c005193",
@@ -2882,6 +2930,22 @@
       "rdg": "",
       "category": "Non classé",
       "collected_at": "2026-12-28T14:09:26.146311+00:00"
+    },
+    {
+      "id": "13a1431b941f16ae71e5",
+      "title": "South Africa apology after Markram's bat hits fan",
+      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 17:50:43 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.861849+00:00"
     },
     {
       "id": "ef85c3c1c8adbdc8b4e6",
@@ -2945,7 +3009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203658+00:00"
+      "collected_at": "2026-12-29T11:48:13.872490+00:00"
     },
     {
       "id": "b29f1a20b605a25b87ee",
@@ -2993,7 +3057,23 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203676+00:00"
+      "collected_at": "2026-12-29T11:48:13.872507+00:00"
+    },
+    {
+      "id": "2bc72b646770e473ba86",
+      "title": "From asylum-seeker hotel to elite cycling team",
+      "summary": "Tesfay has secured a contract with Team Amani and aims to compete in the Tour de France Femme.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j692ge977o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 09:31:13 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T11:48:13.861841+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -3153,7 +3233,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149289+00:00"
+      "collected_at": "2026-12-29T11:48:13.861749+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -3185,7 +3265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149385+00:00"
+      "collected_at": "2026-12-29T11:48:13.861865+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -3233,7 +3313,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149332+00:00"
+      "collected_at": "2026-12-29T11:48:13.861786+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -3265,7 +3345,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149462+00:00"
+      "collected_at": "2026-12-29T11:48:13.861903+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -3281,7 +3361,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149497+00:00"
+      "collected_at": "2026-12-29T11:48:13.861934+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -3713,7 +3793,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149298+00:00"
+      "collected_at": "2026-12-29T11:48:13.861756+00:00"
     },
     {
       "id": "3fe34208a201ac02bc82",
@@ -3729,7 +3809,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.149341+00:00"
+      "collected_at": "2026-12-29T11:48:13.861793+00:00"
     },
     {
       "id": "8427a8cbd079b970c989",
@@ -3745,7 +3825,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.943002+00:00"
+      "collected_at": "2026-12-29T11:48:13.835331+00:00"
     },
     {
       "id": "35e7c528d6828542077b",
@@ -3761,7 +3841,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.943042+00:00"
+      "collected_at": "2026-12-29T11:48:13.835368+00:00"
     },
     {
       "id": "b78bbb0ff384d245c59e",
@@ -3777,7 +3857,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.943029+00:00"
+      "collected_at": "2026-12-29T11:48:13.835355+00:00"
     },
     {
       "id": "d28e593efd2a4c4210f0",
@@ -3793,7 +3873,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942849+00:00"
+      "collected_at": "2026-12-29T11:48:13.835169+00:00"
     },
     {
       "id": "c00c5821ff5e08343203",
@@ -3809,7 +3889,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203462+00:00"
+      "collected_at": "2026-12-29T11:48:13.872303+00:00"
     },
     {
       "id": "9c7e47e7eb3ccf5b15be",
@@ -3825,7 +3905,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942880+00:00"
+      "collected_at": "2026-12-29T11:48:13.835244+00:00"
     },
     {
       "id": "af44b80faf1a65cf84dd",
@@ -3857,7 +3937,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203471+00:00"
+      "collected_at": "2026-12-29T11:48:13.872311+00:00"
     },
     {
       "id": "f35b2b72fc4ea4e494d3",
@@ -3873,7 +3953,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203488+00:00"
+      "collected_at": "2026-12-29T11:48:13.872328+00:00"
     },
     {
       "id": "9d0e3ac66710bbd0b626",
@@ -3889,7 +3969,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942929+00:00"
+      "collected_at": "2026-12-29T11:48:13.835272+00:00"
     },
     {
       "id": "352ac70af4eb1604417e",
@@ -3905,7 +3985,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203501+00:00"
+      "collected_at": "2026-12-29T11:48:13.872340+00:00"
     },
     {
       "id": "411f5e8cb7bb8591d757",
@@ -3921,62 +4001,14 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203510+00:00"
+      "collected_at": "2026-12-29T11:48:13.872349+00:00"
     },
     {
-      "id": "b452737f9836584de3b3",
-      "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
-      "summary": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-      "url": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
-      "published": "Mon, 28 Dec 2026 16:51:14 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010647+00:00"
-    },
-    {
-      "id": "2221eaa31fe7fda61fe3",
-      "title": "CAN 2027: malgré les doutes sur les préparatifs, Patrice Motsepe réaffirme sa confiance",
-      "summary": "Le président de la Confédération africaine de football assure que la CAN 2027 se tiendra comme prévu au Kenya, en Tanzanie et en Ouganda. Une délégation de la CAF se rendra dans les trois pays fin janvier pour suivre les préparatifs.",
-      "url": "https://www.rfi.fr/fr/afrique-foot/20261228-can-2027-malgr%C3%A9-les-doutes-sur-les-pr%C3%A9paratifs-patrice-motsepe-r%C3%A9affirme-sa-confiance",
-      "published": "Mon, 28 Dec 2026 16:16:30 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.943084+00:00"
-    },
-    {
-      "id": "629d705e4100f430f8bb",
-      "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
-      "summary": "South Africa expressed its solidarity with the Cuban people on Monday after the US attacked a naval shipyard in Havana. Pretoria warned that the strikes would provoke instability and crisis.",
-      "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
-      "published": "Mon, 28 Dec 2026 16:13:11 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:54.203527+00:00"
-    },
-    {
-      "id": "9f05ce7278736158efec",
-      "title": "Brilliant Bedingham leaves England needing history",
-      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 16:06:35 GMT",
+      "id": "38090aedd45c2cccb4eb",
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 17:25:57 GMT",
       "source": "BBC News Africa",
       "language": "EN",
       "status": "À QUALIFIER",
@@ -3985,39 +4017,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T08:57:06.793010+00:00"
-    },
-    {
-      "id": "615806f2481a1daea0cc",
-      "title": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain",
-      "summary": "À Kinshasa, le drame ne se limite plus aux maisons emportées et aux murs effondrés. Quatre jours après les pluies qui ont fait 115 morts et 12 disparus, un rapport de la Division provinciale de la santé, situation au 24 décembre, que RFI a pu consulter, montre que le risque se déplace vers l’eau sale et les soins interrompus.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-rdc-apr%C3%A8s-les-inondations-%C3%A0-kinshasa-le-risque-sanitaire-s-ajoute-au-lourd-bilan-humain",
-      "published": "Mon, 28 Dec 2026 16:03:39 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.942986+00:00"
-    },
-    {
-      "id": "d8d5622670062666a19f",
-      "title": "Attaque meurtrière contre l’armée tchadienne: «JAS opère dans une terrain qu’il connaît bien»",
-      "summary": "Au moins 56 militaires ont été tués dans une attaque contre l’armée tchadienne dans la région du Lac le 25 décembre dernier. L'assaut est attribué à JAS, la faction de Boko Haram qui opère dans le secteur. Vincent Foucher, chercheur au CNRS et spécialiste notamment de Boko Haram, est l’invité d’Afrique midi.",
-      "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-jas-op%C3%A8re-dans-une-terrain-qu-il-conna%C3%AEt-bien",
-      "published": "Mon, 28 Dec 2026 14:50:43 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T10:53:53.943071+00:00"
+      "collected_at": "2026-12-29T11:48:13.861825+00:00"
     }
   ]
 }
