@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T21:43:22.196944+00:00",
+  "updated_at": "2026-12-29T22:39:39.250503+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
       "source": "RFI Afrique",
       "status": "OK",
-      "items": 24
+      "items": 23
     },
     {
       "source": "BBC News Africa",
@@ -689,7 +689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088364+00:00"
+      "collected_at": "2026-12-29T22:39:39.188041+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -705,7 +705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088592+00:00"
+      "collected_at": "2026-12-29T22:39:39.188179+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -721,7 +721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088609+00:00"
+      "collected_at": "2026-12-29T22:39:39.188190+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -737,7 +737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088467+00:00"
+      "collected_at": "2026-12-29T22:39:39.188108+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -753,7 +753,23 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088731+00:00"
+      "collected_at": "2026-12-29T22:39:39.188309+00:00"
+    },
+    {
+      "id": "a66a7ce0312249ee5864",
+      "title": "Nigeria: 41 morts dans l'accident d'un camion surchargé dans l'État de Niger",
+      "summary": "Au Nigeria, 41 personnes sont mortes et 71 autres ont été blessées dans un accident de la route survenu lundi 28 décembre au matin dans l'État de Niger, dans le centre du pays. Ces voyageurs, partis de l'État de Katsina, se rendaient à Lagos. Une enquête a été ouverte pour déterminer les causes exactes de l'accident, mais les premiers éléments établissent déjà que le véhicule était inadapté au transport de personnes et surchargé.",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-nigeria-41-morts-dans-l-accident-d-un-camion-surcharg%C3%A9-dans-l-%C3%A9tat-de-niger",
+      "published": "Tue, 29 Dec 2026 22:31:50 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T22:39:39.076834+00:00"
     },
     {
       "id": "ff55766f0e1e620150c6",
@@ -769,14 +785,14 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991852+00:00"
+      "collected_at": "2026-12-29T22:39:39.076812+00:00"
     },
     {
-      "id": "c47bb2ea90e2625751f1",
-      "title": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
-      "summary": "The United States faces mounting international condemnation following its strikes on Cuba. The United States faces mounting international condemnation following its strikes on Cuba.",
-      "url": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
-      "published": "Tue, 29 Dec 2026 20:46:13 +0000",
+      "id": "9771a87a63f8e7619846",
+      "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+      "summary": "Forced from Niger, Mahamid Arab families are setting up makeshift camps, fleeing with only what they can carry as an end-of-year deadline leaves their future uncertain.",
+      "url": "http://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/",
+      "published": "Tue, 29 Dec 2026 20:54:27 +0000",
       "source": "Africanews",
       "language": "EN",
       "status": "À QUALIFIER",
@@ -785,7 +801,23 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196173+00:00"
+      "collected_at": "2026-12-29T22:39:39.249953+00:00"
+    },
+    {
+      "id": "c47bb2ea90e2625751f1",
+      "title": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
+      "summary": "The United States faces mounting international condemnation following its strikes on Cuba. The United States faces mounting international condemnation following its strikes on Cuba.",
+      "url": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/",
+      "published": "Tue, 29 Dec 2026 20:48:04 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T22:39:39.249932+00:00"
     },
     {
       "id": "7fd8cb82ddecf8b2e4e5",
@@ -801,23 +833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991785+00:00"
-    },
-    {
-      "id": "9771a87a63f8e7619846",
-      "title": "Expelled Arabs race from Niger as borders close, deadline looms",
-      "summary": "Forced from Niger, Mahamid Arab families are setting up makeshift camps, fleeing with only what they can carry as an end-of-year deadline leaves their future uncertain.",
-      "url": "http://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/",
-      "published": "Tue, 29 Dec 2026 19:49:07 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196200+00:00"
+      "collected_at": "2026-12-29T22:39:39.076743+00:00"
     },
     {
       "id": "04aa25684b6b3a497224",
@@ -833,7 +849,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991827+00:00"
+      "collected_at": "2026-12-29T22:39:39.076786+00:00"
     },
     {
       "id": "418f8e4a9dab90a6d3f1",
@@ -849,7 +865,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196220+00:00"
+      "collected_at": "2026-12-29T22:39:39.249967+00:00"
     },
     {
       "id": "a9f81eea21dd572f9868",
@@ -865,7 +881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196243+00:00"
+      "collected_at": "2026-12-29T22:39:39.249983+00:00"
     },
     {
       "id": "94425411d9cab135d5c4",
@@ -881,7 +897,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196266+00:00"
+      "collected_at": "2026-12-29T22:39:39.249999+00:00"
     },
     {
       "id": "13a1431b941f16ae71e5",
@@ -897,7 +913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088537+00:00"
+      "collected_at": "2026-12-29T22:39:39.188141+00:00"
     },
     {
       "id": "fc4829ce0f9c492feff3",
@@ -913,7 +929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196304+00:00"
+      "collected_at": "2026-12-29T22:39:39.250024+00:00"
     },
     {
       "id": "73b68ed2d9453a1335a4",
@@ -929,7 +945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196284+00:00"
+      "collected_at": "2026-12-29T22:39:39.250011+00:00"
     },
     {
       "id": "6edead376a0ae44b597b",
@@ -945,7 +961,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088187+00:00"
+      "collected_at": "2026-12-29T22:39:39.187907+00:00"
     },
     {
       "id": "932691b5ac6e0fc0c175",
@@ -961,7 +977,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196324+00:00"
+      "collected_at": "2026-12-29T22:39:39.250037+00:00"
     },
     {
       "id": "92fabfa7e08cec2f19e9",
@@ -980,6 +996,22 @@
       "collected_at": "2026-12-29T14:00:29.341949+00:00"
     },
     {
+      "id": "74a8d37f98260e8e4112",
+      "title": "England crumble to huge defeat in second Test",
+      "summary": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T22:39:39.187947+00:00"
+    },
+    {
       "id": "ec37474b47e9072d86b6",
       "title": "Mauritanie: le budget 2027 adopté durant une séance boycottée par les députés d’opposition",
       "summary": "En Mauritanie, séance électrique entre députés de la majorité et ceux de l'opposition, à l'occasion du vote du budget de l'État pour 2027. La trentaine de représentants de l'opposition a claqué la porte de l'hémicycle. Ils dénoncent le non-respect du règlement intérieur de l'Assemblée, notamment la limitation de leur temps de parole lors des débats. Selon eux, il leur est impossible de discuter dans de bonnes conditions d'un texte aussi important que la loi de finances. Du côté de la majorité, on appelle au calme et au respect du calendrier parlementaire, estimant que les débats doivent se poursuivre malgré les tensions.",
@@ -993,7 +1025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992022+00:00"
+      "collected_at": "2026-12-29T22:39:39.076999+00:00"
     },
     {
       "id": "e360c5b935ce897b6335",
@@ -1009,7 +1041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991958+00:00"
+      "collected_at": "2026-12-29T22:39:39.076935+00:00"
     },
     {
       "id": "3349a198451484a65caf",
@@ -1025,7 +1057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196492+00:00"
+      "collected_at": "2026-12-29T22:39:39.250144+00:00"
     },
     {
       "id": "0cb6f68262a354f00834",
@@ -1041,7 +1073,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196341+00:00"
+      "collected_at": "2026-12-29T22:39:39.250049+00:00"
     },
     {
       "id": "ef1af1d61b1a477bed6d",
@@ -1057,7 +1089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196358+00:00"
+      "collected_at": "2026-12-29T22:39:39.250060+00:00"
     },
     {
       "id": "693139d4cd60723dd361",
@@ -1073,7 +1105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992044+00:00"
+      "collected_at": "2026-12-29T22:39:39.077020+00:00"
     },
     {
       "id": "e52002590189cbccb7a3",
@@ -1089,7 +1121,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088217+00:00"
+      "collected_at": "2026-12-29T22:39:39.187934+00:00"
     },
     {
       "id": "dc82c7d9c30a86dea61f",
@@ -1105,7 +1137,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196376+00:00"
+      "collected_at": "2026-12-29T22:39:39.250071+00:00"
     },
     {
       "id": "fde5e64696be2f13cd74",
@@ -1121,7 +1153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196395+00:00"
+      "collected_at": "2026-12-29T22:39:39.250084+00:00"
     },
     {
       "id": "e14d71363025f4d196bd",
@@ -1137,7 +1169,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991940+00:00"
+      "collected_at": "2026-12-29T22:39:39.076917+00:00"
     },
     {
       "id": "bcf30c1848a428b361ff",
@@ -1153,7 +1185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196412+00:00"
+      "collected_at": "2026-12-29T22:39:39.250095+00:00"
     },
     {
       "id": "98b6091b1917cbe6c5c0",
@@ -1169,7 +1201,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196430+00:00"
+      "collected_at": "2026-12-29T22:39:39.250107+00:00"
     },
     {
       "id": "7c1e0c7729a480305861",
@@ -1185,7 +1217,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196449+00:00"
+      "collected_at": "2026-12-29T22:39:39.250120+00:00"
     },
     {
       "id": "1d2e70614ad7c74c9721",
@@ -1233,7 +1265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196726+00:00"
+      "collected_at": "2026-12-29T22:39:39.250362+00:00"
     },
     {
       "id": "8aa2c1d53107962c0b87",
@@ -1249,7 +1281,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196536+00:00"
+      "collected_at": "2026-12-29T22:39:39.250177+00:00"
     },
     {
       "id": "bd8a58e4a69c18e6c485",
@@ -1265,7 +1297,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196572+00:00"
+      "collected_at": "2026-12-29T22:39:39.250251+00:00"
     },
     {
       "id": "54701428a9c61015a9e9",
@@ -1281,7 +1313,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196709+00:00"
+      "collected_at": "2026-12-29T22:39:39.250351+00:00"
     },
     {
       "id": "530135b3c15467432dd1",
@@ -1297,7 +1329,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196627+00:00"
+      "collected_at": "2026-12-29T22:39:39.250304+00:00"
     },
     {
       "id": "767b56dfdc4ac69bea72",
@@ -1313,7 +1345,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196470+00:00"
+      "collected_at": "2026-12-29T22:39:39.250133+00:00"
     },
     {
       "id": "4982a5d174909a54102f",
@@ -1329,7 +1361,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196512+00:00"
+      "collected_at": "2026-12-29T22:39:39.250155+00:00"
     },
     {
       "id": "fe2a549af38919667e23",
@@ -1345,7 +1377,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991915+00:00"
+      "collected_at": "2026-12-29T22:39:39.076893+00:00"
     },
     {
       "id": "e3f2ecd694cb50b739ce",
@@ -1361,7 +1393,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.196525+00:00"
+      "collected_at": "2026-12-29T22:39:39.250166+00:00"
     },
     {
       "id": "5de877f69e5c1de44777",
@@ -1377,7 +1409,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992142+00:00"
+      "collected_at": "2026-12-29T22:39:39.077114+00:00"
     },
     {
       "id": "03432ef8fbae3fa06044",
@@ -1393,7 +1425,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991896+00:00"
+      "collected_at": "2026-12-29T22:39:39.076874+00:00"
     },
     {
       "id": "a4737abd00f8ad5c3009",
@@ -1425,7 +1457,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992001+00:00"
+      "collected_at": "2026-12-29T22:39:39.076977+00:00"
     },
     {
       "id": "9933c89817671969f85f",
@@ -1441,7 +1473,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.991873+00:00"
+      "collected_at": "2026-12-29T22:39:39.076853+00:00"
     },
     {
       "id": "418371a856ea4a43e3fb",
@@ -1457,7 +1489,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992080+00:00"
+      "collected_at": "2026-12-29T22:39:39.077055+00:00"
     },
     {
       "id": "0aad9f4e26f16c8e5d48",
@@ -1473,7 +1505,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:21.992120+00:00"
+      "collected_at": "2026-12-29T22:39:39.077093+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -1985,7 +2017,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088627+00:00"
+      "collected_at": "2026-12-29T22:39:39.188233+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -2097,7 +2129,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088382+00:00"
+      "collected_at": "2026-12-29T22:39:39.188053+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -2113,7 +2145,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088780+00:00"
+      "collected_at": "2026-12-29T22:39:39.188330+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -2769,7 +2801,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088556+00:00"
+      "collected_at": "2026-12-29T22:39:39.188155+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -2977,7 +3009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088450+00:00"
+      "collected_at": "2026-12-29T22:39:39.188097+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -3025,7 +3057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088679+00:00"
+      "collected_at": "2026-12-29T22:39:39.188284+00:00"
     },
     {
       "id": "4f058bca58f39c3b5308",
@@ -3153,7 +3185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088276+00:00"
+      "collected_at": "2026-12-29T22:39:39.187984+00:00"
     },
     {
       "id": "6f88be501c7f2c005193",
@@ -3329,7 +3361,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088520+00:00"
+      "collected_at": "2026-12-29T22:39:39.188130+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -3489,7 +3521,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088315+00:00"
+      "collected_at": "2026-12-29T22:39:39.188008+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -3521,7 +3553,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088574+00:00"
+      "collected_at": "2026-12-29T22:39:39.188167+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -3569,7 +3601,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088398+00:00"
+      "collected_at": "2026-12-29T22:39:39.188064+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -3601,7 +3633,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088662+00:00"
+      "collected_at": "2026-12-29T22:39:39.188273+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -3617,7 +3649,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T21:43:22.088764+00:00"
+      "collected_at": "2026-12-29T22:39:39.188320+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -3986,38 +4018,6 @@
       "rdg": "",
       "category": "Non classé",
       "collected_at": "2026-12-27T11:42:09.694743+00:00"
-    },
-    {
-      "id": "91f652f0fe2549e8d4c6",
-      "title": "Gabon: les autorités annoncent l'expulsion prochaine d'une centaine de sans-papiers",
-      "summary": "Au Gabon, les autorités vont expulser 100 étrangers vivant sans papiers avant le 31 décembre prochain. L’annonce a été faite jeudi 24 décembre 2026 au terme d’une réunion entre le ministre des Affaires étrangères et celui de l’Intérieur, en présence du représentant des Nations unies et de l’Organisation internationale pour la migration (OMI). Ce nombre n’est qu’un premier lot car 392 immigrés sans papiers ont été arrêtés et placés au centre de rétention de la Direction générale de la documentation et de l’immigration (DGDI). Tous doivent partir aux frais de leurs pays respectifs. Les expulsions ont déjà commencé.",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-gabon-les-autorit%C3%A9s-annoncent-l-expulsion-prochaine-d-une-centaine-de-sans-papiers",
-      "published": "Sat, 26 Dec 2026 01:10:33 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-27T23:07:31.861812+00:00"
-    },
-    {
-      "id": "a744811832c2529ef9b5",
-      "title": "Burkina Faso: un influent pasteur enlevé par des «hommes armés non identifiés» à Ouagadougou",
-      "summary": "Au Burkina Faso, un influent pasteur, le Dr Pousga Étienne Zongo, est porté disparu depuis le 29 novembre 2026. L’annonce officielle a été faite par l’Église des Assemblées de Dieu, qu’il préside, ce jeudi 24 décembre 2026. Le religieux a été enlevé par des hommes non identifiés à Ouagadougou, précise l’organisation religieuse dans un communiqué. Un enlèvement survenu dans un contexte de crise au sein de cette communauté.",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-burkina-faso-un-influent-pasteur-enlev%C3%A9-par-des-hommes-arm%C3%A9s-non-identifi%C3%A9s-%C3%A0-ouagadougou",
-      "published": "Sat, 26 Dec 2026 01:10:16 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-27T22:11:33.051927+00:00"
     }
   ]
 }
