@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T09:54:21.010873+00:00",
+  "updated_at": "2026-12-29T10:53:54.203792+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
       "source": "RFI Afrique",
       "status": "OK",
-      "items": 23
+      "items": 24
     },
     {
       "source": "BBC News Africa",
@@ -689,7 +689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873022+00:00"
+      "collected_at": "2026-12-29T10:53:54.149315+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -705,7 +705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873077+00:00"
+      "collected_at": "2026-12-29T10:53:54.149394+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -721,7 +721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873083+00:00"
+      "collected_at": "2026-12-29T10:53:54.149402+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -737,7 +737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873057+00:00"
+      "collected_at": "2026-12-29T10:53:54.149366+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -753,7 +753,199 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873143+00:00"
+      "collected_at": "2026-12-29T10:53:54.149489+00:00"
+    },
+    {
+      "id": "e14d71363025f4d196bd",
+      "title": "Maurice: Mort de Serge Clair, figure politique et chantre de l’autonomie de l’île Rodrigues",
+      "summary": "Serge Clair est mort lundi 28 décembre 2026 à l’âge de 86 ans. Figure majeure de la vie politique rodriguaise, territoire faisant partie de la République de Maurice, cet ancien prêtre avait fondé l’Organisation du peuple rodriguais en 1976 et consacré sa carrière à la reconnaissance politique de son île. Son combat avait abouti à l’instauration de l’autonomie en 2002. Mais plus de deux décennies après cette avancée institutionnelle, la question de la capacité de Rodrigues à décider pleinement de son avenir reste au cœur du débat politique local.",
+      "url": "https://www.rfi.fr/fr/afrique/20261229-maurice-mort-de-serge-clair-figure-politique-et-chantre-de-l-autonomie-de-l-%C3%AEle-rodrigues",
+      "published": "Tue, 29 Dec 2026 10:45:14 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:53.942830+00:00"
+    },
+    {
+      "id": "bcf30c1848a428b361ff",
+      "title": "Chilean protesters clash with police over river pollution",
+      "summary": "Thousands rally in Santiago against Anglo American, blaming its copper mines for polluting the Mapocho River and demanding closure and cleanup.",
+      "url": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution/",
+      "published": "Tue, 29 Dec 2026 10:20:31 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203371+00:00"
+    },
+    {
+      "id": "98b6091b1917cbe6c5c0",
+      "title": "Thousands of Arabs risk statelessness as they flee Niger ahead of deadline",
+      "summary": "Tens of thousands of Arabs have fled Niger before an end-of-year deadline, including citizens born and raised in the west African nation, as authorities launch a violent crackdown targeting the minority Mahamid ethnic group.",
+      "url": "http://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+      "published": "Tue, 29 Dec 2026 10:18:53 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203392+00:00"
+    },
+    {
+      "id": "7c1e0c7729a480305861",
+      "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
+      "summary": "Dancers in vivid costumes filled Calabar for Nigeria’s Calabar Carnival, celebrating music, dance and culture in Africa’s ‘biggest street party’.",
+      "url": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/",
+      "published": "Tue, 29 Dec 2026 10:17:56 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203405+00:00"
+    },
+    {
+      "id": "1d2e70614ad7c74c9721",
+      "title": "Goma diocese serves Christmas meal to vulnerable people displaced by war",
+      "summary": "To celebrate Christmas, the Bishop of Goma organised a meal for homeless children, orphans, widows, and the elderly. This act of solidarity was intended to bring a little comfort to the most vulnerable, as the war in eastern DRC continues to upend thousands of lives.",
+      "url": "http://www.africanews.com/2026/12/27/goma-diocese-serves-christmas-meal-to-vulnerable-people-displaced-by-war/",
+      "published": "Tue, 29 Dec 2026 10:14:32 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203667+00:00"
+    },
+    {
+      "id": "3349a198451484a65caf",
+      "title": "Greek capital glows as thousands release lanterns into the sky",
+      "summary": "Crowds filled Kotzia Square in Athens for the Night of Wishes, sending lanterns skyward with messages of health, peace and unity ahead of New Year celebrations.",
+      "url": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
+      "published": "Tue, 29 Dec 2026 10:03:01 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203415+00:00"
+    },
+    {
+      "id": "3989c92e20a0e737a221",
+      "title": "Cameroon concert stampede kills at least 21 before Tiakola show",
+      "summary": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Yaoundé where French rapper Tiakola was set to perform.",
+      "url": "http://www.africanews.com/2026/12/27/cameroon-concert-stampede-kills-at-least-21-before-tiakola-show/",
+      "published": "Tue, 29 Dec 2026 09:49:41 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203649+00:00"
+    },
+    {
+      "id": "fdb7cacf24cb1531cf4e",
+      "title": "Ebola detected on DR Congo island after 30 deaths reported",
+      "summary": "Authorities are urging residents to remain alert, report suspected infections and cooperate with health teams so that cases can be identified and treated quickly.",
+      "url": "http://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/",
+      "published": "Tue, 29 Dec 2026 09:37:51 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203562+00:00"
+    },
+    {
+      "id": "8aa2c1d53107962c0b87",
+      "title": "Expert questions military justification for US strike on Cuba",
+      "summary": "The latest confrontation follows months of increased US economic pressure on Cuba, adding to an already severe crisis on the island.",
+      "url": "http://www.africanews.com/2026/12/29/expert-questions-military-justification-for-us-strike-on-cuba/",
+      "published": "Tue, 29 Dec 2026 09:35:42 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203452+00:00"
+    },
+    {
+      "id": "bd8a58e4a69c18e6c485",
+      "title": "Drought and rising temperatures threaten Kenya's camel herds",
+      "summary": "Camels are built to survive harsh, dry conditions, but even they are struggling as droughts intensify in parts of Kenya. For herder Mohammed, changing weather has meant travelling further for pasture.",
+      "url": "http://www.africanews.com/2026/12/28/drought-and-rising-temperatures-threaten-kenyas-camel-herds/",
+      "published": "Tue, 29 Dec 2026 09:34:27 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203479+00:00"
+    },
+    {
+      "id": "54701428a9c61015a9e9",
+      "title": "MSF suspends operations in South Sudan amid escalating violence",
+      "summary": "Healthcare services have come to a standstill in parts of South Sudan, as fears of renewed violence force medical staff and vulnerable residents to flee for their lives.",
+      "url": "http://www.africanews.com/2026/12/28/msf-suspends-operations-in-south-sudan-amid-escalating-violence/",
+      "published": "Tue, 29 Dec 2026 09:33:04 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203554+00:00"
+    },
+    {
+      "id": "530135b3c15467432dd1",
+      "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+      "summary": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
+      "url": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+      "published": "Tue, 29 Dec 2026 09:31:29 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-29T10:53:54.203518+00:00"
     },
     {
       "id": "767b56dfdc4ac69bea72",
@@ -769,7 +961,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010546+00:00"
+      "collected_at": "2026-12-29T10:53:54.203425+00:00"
     },
     {
       "id": "6edead376a0ae44b597b",
@@ -785,7 +977,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.872957+00:00"
+      "collected_at": "2026-12-29T10:53:54.149182+00:00"
     },
     {
       "id": "4982a5d174909a54102f",
@@ -801,7 +993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010580+00:00"
+      "collected_at": "2026-12-29T10:53:54.203435+00:00"
     },
     {
       "id": "fe2a549af38919667e23",
@@ -817,7 +1009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645624+00:00"
+      "collected_at": "2026-12-29T10:53:53.942807+00:00"
     },
     {
       "id": "e3f2ecd694cb50b739ce",
@@ -833,7 +1025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010591+00:00"
+      "collected_at": "2026-12-29T10:53:54.203444+00:00"
     },
     {
       "id": "5de877f69e5c1de44777",
@@ -849,7 +1041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645714+00:00"
+      "collected_at": "2026-12-29T10:53:53.942970+00:00"
     },
     {
       "id": "03432ef8fbae3fa06044",
@@ -865,7 +1057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645611+00:00"
+      "collected_at": "2026-12-29T10:53:53.942789+00:00"
     },
     {
       "id": "a4737abd00f8ad5c3009",
@@ -897,7 +1089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.872971+00:00"
+      "collected_at": "2026-12-29T10:53:54.149206+00:00"
     },
     {
       "id": "1489160c8143a8408e27",
@@ -913,7 +1105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645651+00:00"
+      "collected_at": "2026-12-29T10:53:53.942867+00:00"
     },
     {
       "id": "9933c89817671969f85f",
@@ -929,7 +1121,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645553+00:00"
+      "collected_at": "2026-12-29T10:53:53.942753+00:00"
     },
     {
       "id": "418371a856ea4a43e3fb",
@@ -945,7 +1137,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645679+00:00"
+      "collected_at": "2026-12-29T10:53:53.942906+00:00"
     },
     {
       "id": "0aad9f4e26f16c8e5d48",
@@ -961,7 +1153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645701+00:00"
+      "collected_at": "2026-12-29T10:53:53.942951+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -1473,7 +1665,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873111+00:00"
+      "collected_at": "2026-12-29T10:53:54.149444+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -1585,7 +1777,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873028+00:00"
+      "collected_at": "2026-12-29T10:53:54.149324+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -1601,7 +1793,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873154+00:00"
+      "collected_at": "2026-12-29T10:53:54.149504+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -2257,7 +2449,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873065+00:00"
+      "collected_at": "2026-12-29T10:53:54.149376+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -2465,7 +2657,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873051+00:00"
+      "collected_at": "2026-12-29T10:53:54.149357+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -2497,7 +2689,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873106+00:00"
+      "collected_at": "2026-12-29T10:53:54.149436+00:00"
     },
     {
       "id": "99be5e8623603327237a",
@@ -2513,7 +2705,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873130+00:00"
+      "collected_at": "2026-12-29T10:53:54.149470+00:00"
     },
     {
       "id": "4f058bca58f39c3b5308",
@@ -2641,7 +2833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.872992+00:00"
+      "collected_at": "2026-12-29T10:53:54.149261+00:00"
     },
     {
       "id": "6f88be501c7f2c005193",
@@ -2753,7 +2945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010749+00:00"
+      "collected_at": "2026-12-29T10:53:54.203658+00:00"
     },
     {
       "id": "b29f1a20b605a25b87ee",
@@ -2801,7 +2993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010762+00:00"
+      "collected_at": "2026-12-29T10:53:54.203676+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -2817,7 +3009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010768+00:00"
+      "collected_at": "2026-12-29T10:53:54.203684+00:00"
     },
     {
       "id": "1e4be9d43a78675166de",
@@ -2833,7 +3025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010774+00:00"
+      "collected_at": "2026-12-29T10:53:54.203693+00:00"
     },
     {
       "id": "d3608cb2fffd45063952",
@@ -2961,7 +3153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873005+00:00"
+      "collected_at": "2026-12-29T10:53:54.149289+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -2993,7 +3185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873071+00:00"
+      "collected_at": "2026-12-29T10:53:54.149385+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -3041,7 +3233,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873034+00:00"
+      "collected_at": "2026-12-29T10:53:54.149332+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -3073,7 +3265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873124+00:00"
+      "collected_at": "2026-12-29T10:53:54.149462+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -3089,7 +3281,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873149+00:00"
+      "collected_at": "2026-12-29T10:53:54.149497+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -3521,7 +3713,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873011+00:00"
+      "collected_at": "2026-12-29T10:53:54.149298+00:00"
     },
     {
       "id": "3fe34208a201ac02bc82",
@@ -3537,7 +3729,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.873039+00:00"
+      "collected_at": "2026-12-29T10:53:54.149341+00:00"
     },
     {
       "id": "8427a8cbd079b970c989",
@@ -3553,7 +3745,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645740+00:00"
+      "collected_at": "2026-12-29T10:53:53.943002+00:00"
     },
     {
       "id": "35e7c528d6828542077b",
@@ -3569,7 +3761,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645770+00:00"
+      "collected_at": "2026-12-29T10:53:53.943042+00:00"
     },
     {
       "id": "b78bbb0ff384d245c59e",
@@ -3585,7 +3777,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645759+00:00"
+      "collected_at": "2026-12-29T10:53:53.943029+00:00"
     },
     {
       "id": "d28e593efd2a4c4210f0",
@@ -3601,7 +3793,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645639+00:00"
+      "collected_at": "2026-12-29T10:53:53.942849+00:00"
     },
     {
       "id": "c00c5821ff5e08343203",
@@ -3617,7 +3809,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010606+00:00"
+      "collected_at": "2026-12-29T10:53:54.203462+00:00"
     },
     {
       "id": "9c7e47e7eb3ccf5b15be",
@@ -3633,7 +3825,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645668+00:00"
+      "collected_at": "2026-12-29T10:53:53.942880+00:00"
     },
     {
       "id": "af44b80faf1a65cf84dd",
@@ -3665,7 +3857,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010612+00:00"
+      "collected_at": "2026-12-29T10:53:54.203471+00:00"
     },
     {
       "id": "f35b2b72fc4ea4e494d3",
@@ -3681,7 +3873,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010625+00:00"
+      "collected_at": "2026-12-29T10:53:54.203488+00:00"
     },
     {
       "id": "9d0e3ac66710bbd0b626",
@@ -3697,7 +3889,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645690+00:00"
+      "collected_at": "2026-12-29T10:53:53.942929+00:00"
     },
     {
       "id": "352ac70af4eb1604417e",
@@ -3713,7 +3905,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010634+00:00"
+      "collected_at": "2026-12-29T10:53:54.203501+00:00"
     },
     {
       "id": "411f5e8cb7bb8591d757",
@@ -3729,7 +3921,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010641+00:00"
+      "collected_at": "2026-12-29T10:53:54.203510+00:00"
     },
     {
       "id": "b452737f9836584de3b3",
@@ -3761,7 +3953,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645799+00:00"
+      "collected_at": "2026-12-29T10:53:53.943084+00:00"
     },
     {
       "id": "629d705e4100f430f8bb",
@@ -3777,7 +3969,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010654+00:00"
+      "collected_at": "2026-12-29T10:53:54.203527+00:00"
     },
     {
       "id": "9f05ce7278736158efec",
@@ -3809,7 +4001,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645728+00:00"
+      "collected_at": "2026-12-29T10:53:53.942986+00:00"
     },
     {
       "id": "d8d5622670062666a19f",
@@ -3825,199 +4017,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645791+00:00"
-    },
-    {
-      "id": "b502f5dd2573b8a37c2d",
-      "title": "Les travailleurs kényans de l’IA mis en lumière par un documentaire projeté à Nairobi",
-      "summary": "Comment l’intelligence artificielle se développe-t-elle ? Quels biais reproduit-elle ? Ces questions font l’objet d’un documentaire américain, Ghost in the machine, sorti en 2026. Il dénonce des structures qui reproduisent des systèmes de domination, en mettant notamment en lumière le rôle des « petites mains » de l’IA, ces modérateurs de contenus ou annotateurs de données qui aident à construire les modèles, souvent dans des pays en développement. Le film donne la parole à plusieurs d’entre eux, basés au Kenya. C’est dans ce cadre qu’une projection a été organisée dans un cinéma de Nairobi, début décembre.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-les-travailleurs-k%C3%A9nyans-de-l-ia-mis-en-lumi%C3%A8re-par-un-documentaire-projet%C3%A9-%C3%A0-nairobi",
-      "published": "Mon, 28 Dec 2026 14:30:01 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645827+00:00"
-    },
-    {
-      "id": "24a151ae37b8ea2015f4",
-      "title": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
-      "summary": "Le Soudan a qualifié le 27 décembre 2026 l'Éthiopie voisine d'« État agresseur », l'accusant de laisser les paramilitaires en guerre contre l'armée franchir la frontière pour mener des attaques en territoire soudanais.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence",
-      "published": "Mon, 28 Dec 2026 14:24:26 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645749+00:00"
-    },
-    {
-      "id": "7ecb9ffc08c238540776",
-      "title": "Trump announces United States 'precision' strike on Cuba",
-      "summary": "Cuban Foreign Minister Bruno Rodriguez condemned the US aggression, insisting Cuba had the right to defend its sovereignty and independence.",
-      "url": "http://www.africanews.com/2026/12/28/trump-announces-united-state-precision-strike-on-cuba/",
-      "published": "Mon, 28 Dec 2026 14:13:46 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010686+00:00"
-    },
-    {
-      "id": "33ceb74071e437506ea2",
-      "title": "Zimbabwe prepares to counter El Niño-linked drought",
-      "summary": "El Niño is threatening to bring drought to Zimbabwe. Low rainfall and high temperatures during planting season have left large areas of farmland short of water, putting food security at risk. Now the country is launching a series of interventions to counter the lack of seasonal rains.",
-      "url": "http://www.africanews.com/2026/12/28/zimbabwe-prepares-to-counter-el-nino-linked-drought/",
-      "published": "Mon, 28 Dec 2026 14:07:48 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010663+00:00"
-    },
-    {
-      "id": "791b8695b51329949181",
-      "title": "Pix of the Day: 28 December, 2026 - New Christmas market in Nairobi, Kenya",
-      "summary": "Pix of the Day: 28 December, 2026 - New Christmas market in Nairobi, Kenya",
-      "url": "http://www.africanews.com/2026/12/28/pix-of-the-day-28-december-2026-new-christmas-market-in-nairobi-kenya/",
-      "published": "Mon, 28 Dec 2026 13:54:17 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010668+00:00"
-    },
-    {
-      "id": "507b366e0cfb9804d938",
-      "title": "Cameroun: la recherche des responsables se poursuit après la bousculade mortelle au concert de Tiakola",
-      "summary": "Le bilan de la bousculade survenue samedi 26 décembre au soir à Yaoundé, avant un concert du rappeur franco-congolais Tiakola, s'est alourdi à 21 morts et 31 blessés, ont annoncé le 27 décembre les autorités, qui ont également annoncé avoir appréhendé les organisateurs du spectacle. Dans les médias et sur les réseaux, les responsabilités, au surlendemain de ce drame, continuent de susciter de vifs débats.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-la-recherche-des-responsables-se-poursuit-apr%C3%A8s-la-bousculade-mortelle-au-concert-de-tiakola",
-      "published": "Mon, 28 Dec 2026 13:50:05 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-28T20:14:56.276410+00:00"
-    },
-    {
-      "id": "d6272e01d1de60f62b3c",
-      "title": "Mali: un enseignant poursuivi en justice pour avoir commenté positivement le droit de manifester en France",
-      "summary": "Au Mali, un enseignant est poursuivi pour, notamment, « atteinte au crédit de l'État » après avoir commenté positivement, sur les réseaux sociaux, le droit de manifester en France. Boubacar Koumaré a été arrêté le 21 décembre par la gendarmerie de Sikasso puis transféré deux jours plus tard à Bamako où il a été placé le 25 décembre sous mandat de dépôt par le pôle judiciaire spécialisé contre la cybercriminalité.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-mali-un-enseignant-poursuivi-en-justice-pour-avoir-comment%C3%A9-positivement-le-droit-de-manifester-en-france",
-      "published": "Mon, 28 Dec 2026 13:39:10 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645838+00:00"
-    },
-    {
-      "id": "56795bf6b9f1060efdbd",
-      "title": "Est de la RDC: les bombardements se poursuivent autour de la cité de Sange, les efforts humanitaires se multiplient",
-      "summary": "Dans l’est de la RDC, les bombardements se sont poursuivis dimanche 27 décembre autour de Sange, dans la plaine de la Ruzizi, au Sud-Kivu, dans le contexte d’une avancée vers Uvira du groupe politico-militaire Front pour la refondation de la Nation (FRN), ex-AFC/M23.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-est-de-la-rdc-les-bombardements-se-poursuivent-autour-de-la-cit%C3%A9-de-sange-les-efforts-humanitaires-se-multiplient",
-      "published": "Mon, 28 Dec 2026 13:19:24 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:20.645780+00:00"
-    },
-    {
-      "id": "aef8247cbb9ef66678ac",
-      "title": "MSF suspends operations in South Sudan as escalating violence forces residents to flee",
-      "summary": "Healthcare services have come to a standstill in parts of South Sudan, as fears of renewed violence force medical staff and vulnerable residents to flee for their lives.",
-      "url": "http://www.africanews.com/2026/12/28/msf-suspends-operations-in-south-sudan-as-escalating-violence-forces-residents-to-flee/",
-      "published": "Mon, 28 Dec 2026 13:07:26 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010674+00:00"
-    },
-    {
-      "id": "4c9ce4c59072425bd55d",
-      "title": "Kinshasa Meets Baroque: A Celebration of Congolese Creativity",
-      "summary": "Part concert, part opera and part dance performance, the colourful production celebrates Congolese creativity and turns joy into an act of resistance",
-      "url": "http://www.africanews.com/2026/12/28/kinshasa-meets-baroque-a-celebration-of-congolese-creativity/",
-      "published": "Mon, 28 Dec 2026 12:06:57 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010704+00:00"
-    },
-    {
-      "id": "1d8f3d1cf40f243ffb8e",
-      "title": "Ebola resurfaces on DR Congo island as 30 deaths reported in a month",
-      "summary": "Authorities are urging residents to remain alert, report suspected infections and cooperate with health teams so that cases can be identified and treated quickly.",
-      "url": "http://www.africanews.com/2026/12/28/ebola-resurfaces-on-dr-congo-island-as-30-deaths-reported-in-a-month/",
-      "published": "Mon, 28 Dec 2026 12:02:20 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T09:54:21.010680+00:00"
-    },
-    {
-      "id": "4a2f5e6c17d25900eedc",
-      "title": "«Cette année, c'est une chaleur extraordinaire»: à Maurice, une quête de fraicheur face à un climat pesant",
-      "summary": "À Maurice, la chaleur s’est installée depuis plusieurs semaines et devient une préoccupation majeure. Le thermomètre a atteint près de 38 °C, soit 5 °C au-dessus des normales saisonnières, parmi les plus fortes températures enregistrées depuis ces 20 dernières années. L’île fait également face à un déficit pluviométrique persistant, dans un contexte marqué par le retour du phénomène climatique El Niño. Un épisode qui interroge sur la vulnérabilité de ce territoire insulaire face aux dérèglements climatiques.",
-      "url": "https://www.rfi.fr/fr/afrique/20261228-cette-ann%C3%A9e-c-est-une-chaleur-extraordinaire-%C3%A0-maurice-une-qu%C3%AAte-de-fraicheur-face-%C3%A0-un-climat-pesant",
-      "published": "Mon, 28 Dec 2026 11:38:26 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T06:28:31.713257+00:00"
+      "collected_at": "2026-12-29T10:53:53.943071+00:00"
     }
   ]
 }
