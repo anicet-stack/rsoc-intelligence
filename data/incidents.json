@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T05:54:43.219433+00:00",
+  "updated_at": "2026-12-30T07:06:18.713758+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
       "source": "RFI Afrique",
       "status": "OK",
-      "items": 24
+      "items": 25
     },
     {
       "source": "BBC News Africa",
@@ -20,6 +20,54 @@
   ],
   "items": [
     {
+      "id": "81311f5daa218a91ab18",
+      "title": "Madagascar: 14 personnes accusées de tentative de meurtre contre le président toujours en attente d’un procès",
+      "summary": "À Madagascar, 14 personnes, soupçonnées d'avoir voulu assassiner le président de transition, le colonel Michaël Randrianirina, ont été inculpées fin mars. La plupart sont en détention préventive depuis neuf mois, et aucun procès n'est annoncé jusqu'ici, poussant les familles à parler de détentions arbitraires. Elles dénoncent aussi des conditions très dures et demandent la libération de leurs proches.",
+      "url": "https://www.rfi.fr/fr/afrique/20261230-madagascar-14-personnes-accus%C3%A9es-de-tentative-de-meurtre-contre-le-pr%C3%A9sident-toujours-en-attente-d-un-proc%C3%A8s",
+      "published": "Wed, 30 Dec 2026 06:57:25 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-30T07:06:18.311482+00:00"
+    },
+    {
+      "id": "a80dbff352a8b4d4082b",
+      "title": "Attaques jihadistes au lac Tchad: «Nous sommes quasiment seuls dans cette lutte», selon Ndjamena",
+      "summary": "Le gouvernement tchadien exprime son soutien au Cameroun voisin endeuillé par une attaque samedi de l’État islamique en Afrique de l'Ouest, l’une des factions héritières de Boko Haram qui a coûté la vie à 12 de ses soldats. Le Tchad, lui-même frappé deux jours plus tôt par une autre faction de la secte islamiste lors d’une attaque au cours de laquelle plus de 200 militaires ont été blessés ou tués, appelle à renforcer la coopération sécuritaire dans la région. Pour revenir sur ces évènements ainsi que sur l’actualité régionale avec notamment l’expulsion des Arabes mahamid du Niger voisin, Gassim Chérif Mahamat, ministre tchadien de la Communication et porte-parole du gouvernement, est notre grand invité Afrique aujourd'hui.",
+      "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20261230-attaques-jihadistes-au-lac-tchad-nous-sommes-quasiment-seuls-dans-cette-lutte-selon-ndjamena",
+      "published": "Wed, 30 Dec 2026 06:50:13 GMT",
+      "source": "RFI Afrique",
+      "language": "FR",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-30T07:06:18.311541+00:00"
+    },
+    {
+      "id": "19ac07c5df275d6a231c",
+      "title": "Congo-Brazzaville: Two opposition leaders freed after presidential pardon",
+      "summary": "Two opposition figures in the Republic of the Congo have been granted a presidential pardon and released from prison. Gen. Jean-Marie Michel Mokoko and André Okombi Salissa were freed on Tuesday.",
+      "url": "http://www.africanews.com/2026/12/30/congo-brazzaville-two-opposition-leaders-freed-after-presidential-pardon/",
+      "published": "Wed, 30 Dec 2026 06:15:35 +0000",
+      "source": "Africanews",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-30T07:06:18.713399+00:00"
+    },
+    {
       "id": "b810ee49bc47ff1e4214",
       "title": "Maurice salue le choix du Kenya pour le prochain sommet du Commonwealth, plutôt que les Maldives",
       "summary": "Le Kenya accueillera le prochain sommet des chefs de gouvernement du Commonwealth, en 2028. La candidature des Maldives n'a finalement pas été retenue, une décision accueillie comme une victoire diplomatique à Port-Louis, qui s'y était fortement opposé. Le gouvernement mauricien s'en est officiellement réjoui mardi 29 décembre, estimant que l'issue de ce dossier conforte sa position sur la souveraineté de l'archipel des Chagos. Un nouvel épisode dans les tensions diplomatiques entre Maurice et les Maldives.",
@@ -33,7 +81,23 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702670+00:00"
+      "collected_at": "2026-12-30T07:06:18.311553+00:00"
+    },
+    {
+      "id": "78f9c0f3520bd6960bad",
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 03:31:51 GMT",
+      "source": "BBC News Africa",
+      "language": "EN",
+      "status": "À QUALIFIER",
+      "level": "À ÉVALUER",
+      "country": "",
+      "city": "",
+      "rdg": "",
+      "category": "Non classé",
+      "collected_at": "2026-12-30T07:06:18.571876+00:00"
     },
     {
       "id": "254a97bbf1985d38571b",
@@ -49,7 +113,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702639+00:00"
+      "collected_at": "2026-12-30T07:06:18.311511+00:00"
     },
     {
       "id": "91f99dc104cab0be9a1f",
@@ -721,7 +785,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075016+00:00"
+      "collected_at": "2026-12-30T07:06:18.571962+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -737,7 +801,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075096+00:00"
+      "collected_at": "2026-12-30T07:06:18.572039+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -753,7 +817,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075102+00:00"
+      "collected_at": "2026-12-30T07:06:18.572046+00:00"
     },
     {
       "id": "2001eb3eeb58abba8d47",
@@ -769,7 +833,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075055+00:00"
+      "collected_at": "2026-12-30T07:06:18.571999+00:00"
     },
     {
       "id": "217733c3c1cb45a25916",
@@ -785,7 +849,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075143+00:00"
+      "collected_at": "2026-12-30T07:06:18.572083+00:00"
     },
     {
       "id": "92bb91cfa38b9f22d345",
@@ -801,7 +865,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702622+00:00"
+      "collected_at": "2026-12-30T07:06:18.311498+00:00"
     },
     {
       "id": "7c3299a59c6c3da23af7",
@@ -817,7 +881,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702681+00:00"
+      "collected_at": "2026-12-30T07:06:18.311562+00:00"
     },
     {
       "id": "a66a7ce0312249ee5864",
@@ -833,7 +897,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702706+00:00"
+      "collected_at": "2026-12-30T07:06:18.311584+00:00"
     },
     {
       "id": "ff55766f0e1e620150c6",
@@ -849,7 +913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702693+00:00"
+      "collected_at": "2026-12-30T07:06:18.311573+00:00"
     },
     {
       "id": "9771a87a63f8e7619846",
@@ -865,7 +929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219090+00:00"
+      "collected_at": "2026-12-30T07:06:18.713430+00:00"
     },
     {
       "id": "c47bb2ea90e2625751f1",
@@ -881,7 +945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219062+00:00"
+      "collected_at": "2026-12-30T07:06:18.713422+00:00"
     },
     {
       "id": "7fd8cb82ddecf8b2e4e5",
@@ -897,7 +961,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702581+00:00"
+      "collected_at": "2026-12-30T07:06:18.311448+00:00"
     },
     {
       "id": "04aa25684b6b3a497224",
@@ -913,7 +977,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702656+00:00"
+      "collected_at": "2026-12-30T07:06:18.311524+00:00"
     },
     {
       "id": "418f8e4a9dab90a6d3f1",
@@ -929,7 +993,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219099+00:00"
+      "collected_at": "2026-12-30T07:06:18.713437+00:00"
     },
     {
       "id": "a9f81eea21dd572f9868",
@@ -945,7 +1009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219108+00:00"
+      "collected_at": "2026-12-30T07:06:18.713446+00:00"
     },
     {
       "id": "94425411d9cab135d5c4",
@@ -961,7 +1025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219120+00:00"
+      "collected_at": "2026-12-30T07:06:18.713456+00:00"
     },
     {
       "id": "13a1431b941f16ae71e5",
@@ -977,7 +1041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075074+00:00"
+      "collected_at": "2026-12-30T07:06:18.572018+00:00"
     },
     {
       "id": "fc4829ce0f9c492feff3",
@@ -993,7 +1057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219135+00:00"
+      "collected_at": "2026-12-30T07:06:18.713470+00:00"
     },
     {
       "id": "73b68ed2d9453a1335a4",
@@ -1009,7 +1073,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219127+00:00"
+      "collected_at": "2026-12-30T07:06:18.713462+00:00"
     },
     {
       "id": "6edead376a0ae44b597b",
@@ -1025,7 +1089,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.074926+00:00"
+      "collected_at": "2026-12-30T07:06:18.571901+00:00"
     },
     {
       "id": "932691b5ac6e0fc0c175",
@@ -1041,7 +1105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219142+00:00"
+      "collected_at": "2026-12-30T07:06:18.713478+00:00"
     },
     {
       "id": "92fabfa7e08cec2f19e9",
@@ -1073,7 +1137,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.074961+00:00"
+      "collected_at": "2026-12-30T07:06:18.571915+00:00"
     },
     {
       "id": "ec37474b47e9072d86b6",
@@ -1089,7 +1153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702809+00:00"
+      "collected_at": "2026-12-30T07:06:18.311676+00:00"
     },
     {
       "id": "e360c5b935ce897b6335",
@@ -1105,7 +1169,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702767+00:00"
+      "collected_at": "2026-12-30T07:06:18.311640+00:00"
     },
     {
       "id": "3349a198451484a65caf",
@@ -1121,7 +1185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219207+00:00"
+      "collected_at": "2026-12-30T07:06:18.713539+00:00"
     },
     {
       "id": "0cb6f68262a354f00834",
@@ -1137,7 +1201,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219149+00:00"
+      "collected_at": "2026-12-30T07:06:18.713484+00:00"
     },
     {
       "id": "ef1af1d61b1a477bed6d",
@@ -1153,7 +1217,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219156+00:00"
+      "collected_at": "2026-12-30T07:06:18.713490+00:00"
     },
     {
       "id": "693139d4cd60723dd361",
@@ -1169,7 +1233,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702822+00:00"
+      "collected_at": "2026-12-30T07:06:18.311689+00:00"
     },
     {
       "id": "e52002590189cbccb7a3",
@@ -1185,7 +1249,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.074953+00:00"
+      "collected_at": "2026-12-30T07:06:18.571908+00:00"
     },
     {
       "id": "dc82c7d9c30a86dea61f",
@@ -1201,7 +1265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219163+00:00"
+      "collected_at": "2026-12-30T07:06:18.713496+00:00"
     },
     {
       "id": "fde5e64696be2f13cd74",
@@ -1217,7 +1281,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219171+00:00"
+      "collected_at": "2026-12-30T07:06:18.713504+00:00"
     },
     {
       "id": "e14d71363025f4d196bd",
@@ -1233,7 +1297,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702757+00:00"
+      "collected_at": "2026-12-30T07:06:18.311630+00:00"
     },
     {
       "id": "bcf30c1848a428b361ff",
@@ -1249,7 +1313,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219177+00:00"
+      "collected_at": "2026-12-30T07:06:18.713510+00:00"
     },
     {
       "id": "98b6091b1917cbe6c5c0",
@@ -1265,7 +1329,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219184+00:00"
+      "collected_at": "2026-12-30T07:06:18.713517+00:00"
     },
     {
       "id": "7c1e0c7729a480305861",
@@ -1281,7 +1345,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219192+00:00"
+      "collected_at": "2026-12-30T07:06:18.713524+00:00"
     },
     {
       "id": "1d2e70614ad7c74c9721",
@@ -1329,7 +1393,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219312+00:00"
+      "collected_at": "2026-12-30T07:06:18.713639+00:00"
     },
     {
       "id": "8aa2c1d53107962c0b87",
@@ -1345,7 +1409,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219227+00:00"
+      "collected_at": "2026-12-30T07:06:18.713558+00:00"
     },
     {
       "id": "bd8a58e4a69c18e6c485",
@@ -1361,7 +1425,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219247+00:00"
+      "collected_at": "2026-12-30T07:06:18.713577+00:00"
     },
     {
       "id": "54701428a9c61015a9e9",
@@ -1377,7 +1441,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219306+00:00"
+      "collected_at": "2026-12-30T07:06:18.713633+00:00"
     },
     {
       "id": "530135b3c15467432dd1",
@@ -1393,7 +1457,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219277+00:00"
+      "collected_at": "2026-12-30T07:06:18.713606+00:00"
     },
     {
       "id": "767b56dfdc4ac69bea72",
@@ -1409,7 +1473,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219200+00:00"
+      "collected_at": "2026-12-30T07:06:18.713532+00:00"
     },
     {
       "id": "4982a5d174909a54102f",
@@ -1425,7 +1489,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219214+00:00"
+      "collected_at": "2026-12-30T07:06:18.713545+00:00"
     },
     {
       "id": "fe2a549af38919667e23",
@@ -1441,7 +1505,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702741+00:00"
+      "collected_at": "2026-12-30T07:06:18.311616+00:00"
     },
     {
       "id": "e3f2ecd694cb50b739ce",
@@ -1457,7 +1521,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.219221+00:00"
+      "collected_at": "2026-12-30T07:06:18.713552+00:00"
     },
     {
       "id": "5de877f69e5c1de44777",
@@ -1473,7 +1537,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702883+00:00"
+      "collected_at": "2026-12-30T07:06:18.311762+00:00"
     },
     {
       "id": "03432ef8fbae3fa06044",
@@ -1489,7 +1553,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702730+00:00"
+      "collected_at": "2026-12-30T07:06:18.311606+00:00"
     },
     {
       "id": "a4737abd00f8ad5c3009",
@@ -1521,7 +1585,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702795+00:00"
+      "collected_at": "2026-12-30T07:06:18.311664+00:00"
     },
     {
       "id": "9933c89817671969f85f",
@@ -1537,7 +1601,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702717+00:00"
+      "collected_at": "2026-12-30T07:06:18.311594+00:00"
     },
     {
       "id": "418371a856ea4a43e3fb",
@@ -1553,7 +1617,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702844+00:00"
+      "collected_at": "2026-12-30T07:06:18.311727+00:00"
     },
     {
       "id": "0aad9f4e26f16c8e5d48",
@@ -1569,7 +1633,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:42.702869+00:00"
+      "collected_at": "2026-12-30T07:06:18.311749+00:00"
     },
     {
       "id": "74def329dd0fbedebe3f",
@@ -2081,7 +2145,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075108+00:00"
+      "collected_at": "2026-12-30T07:06:18.572051+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -2193,7 +2257,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075023+00:00"
+      "collected_at": "2026-12-30T07:06:18.571968+00:00"
     },
     {
       "id": "5107cbf52b9443f8bef6",
@@ -2209,7 +2273,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075155+00:00"
+      "collected_at": "2026-12-30T07:06:18.572095+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -2865,7 +2929,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075082+00:00"
+      "collected_at": "2026-12-30T07:06:18.572026+00:00"
     },
     {
       "id": "d6dcc0667b916e4a86fa",
@@ -3073,7 +3137,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075048+00:00"
+      "collected_at": "2026-12-30T07:06:18.571993+00:00"
     },
     {
       "id": "2a84dc3a52d6f7313d08",
@@ -3121,7 +3185,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075129+00:00"
+      "collected_at": "2026-12-30T07:06:18.572070+00:00"
     },
     {
       "id": "4f058bca58f39c3b5308",
@@ -3249,7 +3313,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.074983+00:00"
+      "collected_at": "2026-12-30T07:06:18.571937+00:00"
     },
     {
       "id": "6f88be501c7f2c005193",
@@ -3425,7 +3489,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075067+00:00"
+      "collected_at": "2026-12-30T07:06:18.572012+00:00"
     },
     {
       "id": "87dcbda804373a4d0ce6",
@@ -3585,7 +3649,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.074997+00:00"
+      "collected_at": "2026-12-30T07:06:18.571943+00:00"
     },
     {
       "id": "7df7258c86e9f55c5658",
@@ -3617,7 +3681,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075089+00:00"
+      "collected_at": "2026-12-30T07:06:18.572033+00:00"
     },
     {
       "id": "5575723dbc3f4626486e",
@@ -3665,7 +3729,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075029+00:00"
+      "collected_at": "2026-12-30T07:06:18.571975+00:00"
     },
     {
       "id": "906eb3441a9af97273ab",
@@ -3697,7 +3761,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075123+00:00"
+      "collected_at": "2026-12-30T07:06:18.572064+00:00"
     },
     {
       "id": "339a1479d09d045e661c",
@@ -3713,7 +3777,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2026-12-30T05:54:43.075149+00:00"
+      "collected_at": "2026-12-30T07:06:18.572089+00:00"
     },
     {
       "id": "03f5eb66cd0007ce260b",
@@ -3954,70 +4018,6 @@
       "rdg": "",
       "category": "Non classé",
       "collected_at": "2026-12-29T09:54:21.010802+00:00"
-    },
-    {
-      "id": "d98ce6b70e0936f26607",
-      "title": "Attacks on oil tankers in Iraqi waters cause $700 million in losses: Iraq govt",
-      "summary": "Recent attacks on oil tankers in Iraqi waters caused the country to lose $700 million, according to a government spokesperson.",
-      "url": "http://www.africanews.com/2026/12/26/attacks-on-oil-tankers-in-iraqi-waters-cause-700-million-in-losses-iraq-govt/",
-      "published": "Sat, 26 Dec 2026 09:31:28 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T08:57:06.989663+00:00"
-    },
-    {
-      "id": "2685ada7ef82803b00dc",
-      "title": "À la Une: les inondations endeuillent Kinshasa, le pouvoir face aux détentions clandestines",
-      "summary": "",
-      "url": "https://www.rfi.fr/fr/podcasts/la-une-de-la-presse-cette-semaine-%C3%A0-kinshasa/20261226-%C3%A0-la-une-les-inondations-endeuillent-kinshasa-le-pouvoir-face-aux-d%C3%A9tentions-clandestines",
-      "published": "Sat, 26 Dec 2026 08:56:19 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-27T14:37:51.517659+00:00"
-    },
-    {
-      "id": "1ef969e6e8d7b5e857b8",
-      "title": "Tchad: au moins 56 soldats tués dans des combats avec les terroristes de Boko Haram",
-      "summary": "Au moins 56 soldats tués, et 145 blessés, dont trois gravement : c’est le lourd bilan, au Tchad, des affrontements contre le groupe terroriste Boko Haram survenu dans la province du Lac Tchad le jeudi 24 décembre. Une information officielle communiquée par l’État-major des armées tard dans la nuit de vendredi 25 décembre, qui fait état de 200 jihadistes tués dans les combats, et 79 blessés, et qui affirme avoir mis en déroute les combattants.",
-      "url": "https://www.rfi.fr/fr/afrique/20261226-tchad-au-moins-56-soldats-tu%C3%A9s-dans-des-combats-avec-les-terroristes-de-boko-haram",
-      "published": "Sat, 26 Dec 2026 08:32:06 GMT",
-      "source": "RFI Afrique",
-      "language": "FR",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-26T18:44:15.666125+00:00"
-    },
-    {
-      "id": "843f36ea5616fd58a943",
-      "title": "Mali, Morocco look to deepen cooperation on military infrastructure",
-      "summary": "A Malian delegation conducted a five-day visit to Morocco this week as the two countries are looking to strenghten their cooperation on military infrastructure.",
-      "url": "http://www.africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure/",
-      "published": "Sat, 26 Dec 2026 08:25:30 +0000",
-      "source": "Africanews",
-      "language": "EN",
-      "status": "À QUALIFIER",
-      "level": "À ÉVALUER",
-      "country": "",
-      "city": "",
-      "rdg": "",
-      "category": "Non classé",
-      "collected_at": "2026-12-29T07:53:25.974600+00:00"
     }
   ]
 }
