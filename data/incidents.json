@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:57:21.669671+00:00",
+  "updated_at": "2027-01-01T14:51:43.990623+00:00",
   "notice": "Collecte automatique de titres publics. Les niveaux, lieux et impacts ne sont pas encore évalués par l'IA ni validés par un analyste.",
   "source_status": [
     {
@@ -81,7 +81,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669430+00:00"
+      "collected_at": "2027-01-01T14:51:43.990368+00:00"
     },
     {
       "id": "781158bdac7b31ef1d60",
@@ -113,7 +113,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669439+00:00"
+      "collected_at": "2027-01-01T14:51:43.990377+00:00"
     },
     {
       "id": "5cdb542e377552096b28",
@@ -129,7 +129,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669448+00:00"
+      "collected_at": "2027-01-01T14:51:43.990387+00:00"
     },
     {
       "id": "f6130a8f4e7c7afd6444",
@@ -145,7 +145,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669459+00:00"
+      "collected_at": "2027-01-01T14:51:43.990400+00:00"
     },
     {
       "id": "37b6823a9c8307cb6922",
@@ -161,7 +161,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669533+00:00"
+      "collected_at": "2027-01-01T14:51:43.990478+00:00"
     },
     {
       "id": "d1375ab73971060a6151",
@@ -177,7 +177,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669468+00:00"
+      "collected_at": "2027-01-01T14:51:43.990411+00:00"
     },
     {
       "id": "8bd749a3b9ee2fa21dec",
@@ -209,7 +209,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669480+00:00"
+      "collected_at": "2027-01-01T14:51:43.990422+00:00"
     },
     {
       "id": "de6f7c5d936bce6311d7",
@@ -257,7 +257,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669489+00:00"
+      "collected_at": "2027-01-01T14:51:43.990432+00:00"
     },
     {
       "id": "1b5323b6bfcc10e84e68",
@@ -305,7 +305,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571989+00:00"
+      "collected_at": "2027-01-01T14:51:43.870756+00:00"
     },
     {
       "id": "fed623bbe47109fb802f",
@@ -369,7 +369,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571865+00:00"
+      "collected_at": "2027-01-01T14:51:43.870651+00:00"
     },
     {
       "id": "672bcd72ecb4c744e049",
@@ -401,7 +401,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669499+00:00"
+      "collected_at": "2027-01-01T14:51:43.990442+00:00"
     },
     {
       "id": "54231c3808da7cd678a0",
@@ -449,7 +449,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669513+00:00"
+      "collected_at": "2027-01-01T14:51:43.990457+00:00"
     },
     {
       "id": "729d492720b70f155fbe",
@@ -465,7 +465,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669522+00:00"
+      "collected_at": "2027-01-01T14:51:43.990467+00:00"
     },
     {
       "id": "b0afd6ee58ca6c4ed91c",
@@ -481,7 +481,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669543+00:00"
+      "collected_at": "2027-01-01T14:51:43.990488+00:00"
     },
     {
       "id": "81311f5daa218a91ab18",
@@ -529,7 +529,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669554+00:00"
+      "collected_at": "2027-01-01T14:51:43.990500+00:00"
     },
     {
       "id": "b810ee49bc47ff1e4214",
@@ -561,7 +561,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571875+00:00"
+      "collected_at": "2027-01-01T14:51:43.870661+00:00"
     },
     {
       "id": "254a97bbf1985d38571b",
@@ -1249,7 +1249,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571914+00:00"
+      "collected_at": "2027-01-01T14:51:43.870703+00:00"
     },
     {
       "id": "3b5999fe8315d7b97b0a",
@@ -1265,7 +1265,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572061+00:00"
+      "collected_at": "2027-01-01T14:51:43.870832+00:00"
     },
     {
       "id": "51136cb2c3f95be37d0d",
@@ -1313,7 +1313,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572125+00:00"
+      "collected_at": "2027-01-01T14:51:43.870897+00:00"
     },
     {
       "id": "92bb91cfa38b9f22d345",
@@ -1505,7 +1505,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572030+00:00"
+      "collected_at": "2027-01-01T14:51:43.870799+00:00"
     },
     {
       "id": "fc4829ce0f9c492feff3",
@@ -2609,7 +2609,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572071+00:00"
+      "collected_at": "2027-01-01T14:51:43.870842+00:00"
     },
     {
       "id": "47130cc9fc210ba3eacb",
@@ -2721,7 +2721,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571924+00:00"
+      "collected_at": "2027-01-01T14:51:43.870713+00:00"
     },
     {
       "id": "32539fa52c2ccea9abaf",
@@ -2737,7 +2737,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.356430+00:00"
+      "collected_at": "2027-01-01T14:51:43.538808+00:00"
     },
     {
       "id": "a9ed75147e7969cae2ff",
@@ -2753,7 +2753,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.356334+00:00"
+      "collected_at": "2027-01-01T14:51:43.538709+00:00"
     },
     {
       "id": "71e8e78e7a9d87834588",
@@ -2817,7 +2817,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.356229+00:00"
+      "collected_at": "2027-01-01T14:51:43.538613+00:00"
     },
     {
       "id": "6c1c60c69057554bed76",
@@ -2849,7 +2849,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669280+00:00"
+      "collected_at": "2027-01-01T14:51:43.990212+00:00"
     },
     {
       "id": "2a0c6778f7ffce99b197",
@@ -2913,7 +2913,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669321+00:00"
+      "collected_at": "2027-01-01T14:51:43.990257+00:00"
     },
     {
       "id": "ef10dbcf9e6f0719dfe9",
@@ -2945,7 +2945,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669330+00:00"
+      "collected_at": "2027-01-01T14:51:43.990266+00:00"
     },
     {
       "id": "896bf233f98ea5a76197",
@@ -3009,7 +3009,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669352+00:00"
+      "collected_at": "2027-01-01T14:51:43.990289+00:00"
     },
     {
       "id": "69c46ddd1e7c24efff4c",
@@ -3025,7 +3025,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669365+00:00"
+      "collected_at": "2027-01-01T14:51:43.990303+00:00"
     },
     {
       "id": "d8e38c7a4210c18abc85",
@@ -3041,7 +3041,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571823+00:00"
+      "collected_at": "2027-01-01T14:51:43.870605+00:00"
     },
     {
       "id": "2ff7736db3026da2fab4",
@@ -3057,7 +3057,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669374+00:00"
+      "collected_at": "2027-01-01T14:51:43.990313+00:00"
     },
     {
       "id": "d3e335b91aaa935c760e",
@@ -3073,7 +3073,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571844+00:00"
+      "collected_at": "2027-01-01T14:51:43.870629+00:00"
     },
     {
       "id": "9770d790f08d9aeddb2f",
@@ -3105,7 +3105,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669396+00:00"
+      "collected_at": "2027-01-01T14:51:43.990332+00:00"
     },
     {
       "id": "35793ab41d7b1fd6dca9",
@@ -3153,7 +3153,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669409+00:00"
+      "collected_at": "2027-01-01T14:51:43.990345+00:00"
     },
     {
       "id": "34cc47049132cc292780",
@@ -3169,7 +3169,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571834+00:00"
+      "collected_at": "2027-01-01T14:51:43.870618+00:00"
     },
     {
       "id": "0d876ee493f18ea1b59d",
@@ -3201,7 +3201,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.669419+00:00"
+      "collected_at": "2027-01-01T14:51:43.990356+00:00"
     },
     {
       "id": "c17548ef69c8c041390b",
@@ -3329,7 +3329,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.571855+00:00"
+      "collected_at": "2027-01-01T14:51:43.870640+00:00"
     },
     {
       "id": "044793b301bd222f1964",
@@ -3361,7 +3361,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572144+00:00"
+      "collected_at": "2027-01-01T14:51:43.870915+00:00"
     },
     {
       "id": "71df62322be86e4554b0",
@@ -4017,7 +4017,7 @@
       "city": "",
       "rdg": "",
       "category": "Non classé",
-      "collected_at": "2027-01-01T13:57:21.572042+00:00"
+      "collected_at": "2027-01-01T14:51:43.870811+00:00"
     }
   ]
 }
